@@ -1,0 +1,2385 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Goodness Augustine, Technical Writer and YouTube Scriptwriter for AI, SaaS and technology brands. Technical writing, YouTube scripts, book trailer scripts, website copy, articles and editing that make complex ideas clear.">
+<meta property="og:title" content="Goodness Augustine | Technical Writer and YouTube Scriptwriter">
+<meta property="og:description" content="Technical writing, YouTube scripts, book trailer scripts, AI and SaaS content, website copy, articles, ebooks and editing by Goodness Augustine.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/png" href="assets/asset-001.png">
+<link rel="apple-touch-icon" href="assets/asset-001.png">
+<title>Goodness Augustine | Technical Writer and YouTube Scriptwriter, AI, SaaS and Technology</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --burgundy:#800020; --burgundy-dark:#5E0018;
+  --blush:#F6DDE5; --blush-soft:#FBEEF2;
+  --warm:#FFF9F7; --wine:#3B1725; --rose:#E8B8C8; --plum:#66545C;
+  --white:#FFFFFF; --line:#F0D9E1;
+  --shadow:0 18px 45px -18px rgba(59,23,37,.20);
+  --shadow-sm:0 8px 28px -12px rgba(59,23,37,.16);
+  --radius:20px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;font-family:"Manrope",system-ui,sans-serif;color:var(--plum);background:var(--warm);line-height:1.65;-webkit-font-smoothing:antialiased;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+h1,h2,h3,h4{font-family:"Sora",system-ui,sans-serif;color:var(--wine);line-height:1.14;margin:0;letter-spacing:-.02em}
+p{margin:0}
+a{color:var(--burgundy);text-decoration:none}
+img{max-width:100%}
+button,input,select,textarea{font:inherit}
+button,select,summary{min-height:40px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+::selection{background:var(--rose);color:var(--wine)}
+:focus-visible{outline:3px solid var(--burgundy);outline-offset:2px;border-radius:6px}
+[hidden]{display:none!important}
+
+/* Navigation */
+.nav{position:sticky;top:0;z-index:70;background:rgba(255,249,247,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;gap:24px;min-height:72px}
+.brand{display:flex;align-items:center;gap:12px;color:var(--wine);flex-shrink:0;padding:10px 0}
+.brand-mark{width:42px;height:42px;border-radius:12px;background:linear-gradient(140deg,var(--burgundy),var(--wine));color:#fff;display:grid;place-items:center;font-family:"Sora",sans-serif;font-weight:800;font-size:15px;box-shadow:0 10px 22px -10px rgba(128,0,32,.65)}
+.brand-name{font-family:"Sora",sans-serif;font-weight:800;font-size:14px;letter-spacing:.13em;line-height:1.2;color:var(--burgundy)}
+.brand-sub{font-size:11px;font-weight:700;letter-spacing:.07em;color:var(--plum);text-transform:uppercase}
+.nav-links{display:flex;align-items:center;gap:22px;margin-left:auto;list-style:none;padding:0}
+.nav-links>li{position:relative}
+.nav-links a,.drop-btn{color:var(--wine);font-weight:700;font-size:14.5px;padding:12px 2px;position:relative;background:none;border:0;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:5px;height:3px;width:100%;border-radius:99px;background:var(--burgundy);transform:scaleX(0);transform-origin:left;transition:transform .3s ease}
+.nav-links a:hover::after,.nav-links a.active::after{transform:scaleX(1)}
+.nav-links a:hover,.drop-btn:hover{color:var(--burgundy)}
+.drop-btn svg{width:15px;height:15px;transition:transform .25s}
+.has-drop.open .drop-btn svg{transform:rotate(180deg)}
+.drop{position:absolute;top:calc(100% + 10px);left:50%;transform:translate(-50%,8px);min-width:290px;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:10px;list-style:none;margin:0;opacity:0;visibility:hidden;transition:opacity .25s ease,transform .25s ease,visibility .25s}
+.drop a{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:12px 14px;border-radius:12px;font-size:14.5px}
+.drop a::after{display:none}
+.drop a:hover{background:var(--blush-soft);color:var(--burgundy)}
+.drop a span{color:var(--rose);font-weight:800}
+@media(hover:hover) and (min-width:1081px){
+  .has-drop:hover .drop,.has-drop:focus-within .drop{opacity:1;visibility:visible;transform:translate(-50%,0)}
+}
+.has-drop.open .drop{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:999px;padding:13px 26px;font-weight:800;font-size:15px;border:2px solid transparent;cursor:pointer;transition:transform .25s ease,background .25s ease,color .25s ease,border-color .25s ease;text-align:center}
+.btn svg{width:18px;height:18px;flex-shrink:0}
+.btn-primary{background:var(--burgundy);color:#fff;box-shadow:0 14px 28px -14px rgba(128,0,32,.75)}
+.btn-primary:hover{background:var(--burgundy-dark);transform:translateY(-2px)}
+.btn-wine{background:var(--wine);color:#fff}
+.btn-wine:hover{background:var(--burgundy);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--wine);border-color:var(--rose)}
+.btn-ghost:hover{border-color:var(--burgundy);color:var(--burgundy);transform:translateY(-2px)}
+.btn-nav{padding:10px 22px;flex-shrink:0}
+.menu-btn{display:none;margin-left:auto;background:var(--blush);border:1px solid var(--rose);border-radius:12px;width:46px;height:46px;cursor:pointer;color:var(--wine);place-items:center}
+.menu-btn svg{width:24px;height:24px}
+
+/* Hero */
+.hero{padding:22px 0 0}
+.hero-panel{position:relative;overflow:hidden;border-radius:34px;background:linear-gradient(120deg,var(--blush-soft) 0%,var(--warm) 55%,var(--blush) 130%);border:1px solid var(--line)}
+.hero-panel::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(128,0,32,.14) 1.4px,transparent 1.5px);background-size:26px 26px;mask-image:linear-gradient(115deg,black 0%,transparent 52%);-webkit-mask-image:linear-gradient(115deg,black 0%,transparent 52%);pointer-events:none}
+.hero-glow{position:absolute;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(232,184,200,.55),transparent 65%);top:-240px;right:-120px;pointer-events:none}
+.hero-in{position:relative;display:grid;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center;padding:72px 64px 80px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);color:var(--burgundy);font-weight:800;font-size:12.5px;letter-spacing:.15em;padding:9px 16px;border-radius:999px;box-shadow:var(--shadow-sm)}
+.eyebrow .dot{width:8px;height:8px;border-radius:50%;background:var(--burgundy);box-shadow:0 0 0 4px var(--blush)}
+.hero h1{font-size:clamp(38px,5vw,60px);font-weight:800;margin:26px 0 20px}
+.hero h1 .hl{color:var(--burgundy)}
+.hero-name{font-family:"Sora",sans-serif;font-weight:800;color:var(--burgundy);font-size:17px;letter-spacing:.04em}
+.hero-role{font-weight:800;color:var(--wine);margin-top:4px}
+.hero-lede{font-size:18px;max-width:580px;margin-top:18px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.hero-proof{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:32px;font-weight:700;font-size:14.5px;color:var(--wine)}
+.hero-proof span{display:inline-flex;align-items:center;gap:8px}
+.hero-proof svg{width:18px;height:18px;color:var(--burgundy)}
+.resume-link{display:inline-flex;align-items:center;gap:8px;margin-top:22px;font-weight:800;font-size:14.5px;background:none;border:0;color:var(--burgundy);cursor:pointer;padding:8px 0}
+.resume-link svg{width:17px;height:17px}
+.resume-link:hover{text-decoration:underline}
+.portrait-zone{position:relative;justify-self:center;width:min(430px,100%)}
+.portrait{position:relative;border-radius:28px;background:linear-gradient(160deg,var(--blush),#fff 66%);border:1px solid var(--rose);box-shadow:var(--shadow);aspect-ratio:4/4.7;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:36px}
+.portrait::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(128,0,32,.15) 1.3px,transparent 1.4px);background-size:22px 22px;mask-image:radial-gradient(circle at 50% 38%,black,transparent 72%);-webkit-mask-image:radial-gradient(circle at 50% 38%,black,transparent 72%)}
+.portrait-ring{position:absolute;width:340px;height:340px;border:2px dashed rgba(128,0,32,.35);border-radius:50%;top:8%;left:50%;transform:translateX(-50%)}
+.portrait-mono{position:relative;width:148px;height:148px;border-radius:50%;background:linear-gradient(145deg,var(--burgundy),var(--wine));color:#fff;display:grid;place-items:center;font-family:"Sora",sans-serif;font-size:52px;font-weight:800;box-shadow:0 24px 44px -18px rgba(128,0,32,.7);border:6px solid #fff}
+.portrait-name{position:relative;font-family:"Sora",sans-serif;font-weight:800;color:var(--wine);font-size:24px;margin-top:26px}
+.portrait-role{position:relative;font-weight:700;color:var(--burgundy);font-size:14.5px;margin-top:4px}
+.portrait-note{position:relative;margin-top:18px;font-size:13px;font-weight:600;background:rgba(255,255,255,.85);border:1px solid var(--line);padding:7px 14px;border-radius:999px}
+.float-chip{position:absolute;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);border-radius:999px;padding:11px 18px;font-weight:800;color:var(--wine);font-size:14px;display:flex;align-items:center;gap:10px;z-index:2}
+.float-chip svg{width:20px;height:20px;color:var(--burgundy)}
+.float-chip small{display:block;font-weight:700;color:var(--plum);font-size:12px}
+.float-chip .chip-icon{width:34px;height:34px;border-radius:50%;background:var(--burgundy);color:#fff;display:grid;place-items:center;flex-shrink:0}
+.float-chip .chip-icon svg{color:#fff;width:17px;height:17px}
+.chip-spec{left:-40px;bottom:-20px;border-radius:18px;animation:floaty 6s ease-in-out infinite}
+.chip-script{right:-26px;top:44px;animation:floaty 7s ease-in-out infinite reverse}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+
+/* Topic strip */
+.strip{color:var(--wine);overflow:hidden;padding:26px 0 6px}
+.strip-track{display:flex;width:max-content;animation:slide 32s linear infinite}
+.strip span{display:inline-flex;align-items:center;gap:26px;padding-right:26px;font-family:"Sora",sans-serif;font-weight:700;font-size:15px;letter-spacing:.05em;white-space:nowrap;color:var(--plum)}
+.strip i{width:7px;height:7px;border-radius:50%;background:var(--burgundy);flex-shrink:0}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* Sections */
+section{padding:96px 0}
+.sec-head{max-width:760px;margin-bottom:52px}
+.sec-head.center{margin-inline:auto;text-align:center}
+.kicker{display:inline-flex;align-items:center;gap:10px;color:var(--burgundy);font-weight:800;font-size:13px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:18px}
+.kicker::before{content:"";width:34px;height:3px;border-radius:99px;background:var(--burgundy)}
+.sec-head.center .kicker::after{content:"";width:34px;height:3px;border-radius:99px;background:var(--burgundy)}
+.sec-head h2{font-size:clamp(30px,4vw,44px);font-weight:800}
+.sec-head p{margin-top:18px;font-size:17.5px}
+.blush-band{background:var(--blush-soft)}
+.reveal{transform:translateY(18px);transition:transform .7s ease}
+.reveal.in{transform:none}
+
+/* About cards */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.about-card{background:var(--blush);border:1px solid var(--rose);border-radius:24px;padding:36px;box-shadow:0 6px 24px -16px rgba(59,23,37,.25);transition:transform .3s ease,box-shadow .3s ease}
+.about-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.about-card .card-icon,.svc-icon,.review-icon{width:54px;height:54px;border-radius:16px;background:#fff;color:var(--burgundy);display:grid;place-items:center;margin-bottom:20px;border:1px solid var(--rose)}
+.about-card .card-icon svg,.svc-icon svg,.review-icon svg{width:26px;height:26px}
+.about-card h3{font-size:21px;margin-bottom:12px}
+.about-card p{color:#54424B;font-size:16px}
+.expertise{list-style:none;padding:0;margin:4px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:11px 20px}
+.expertise li{display:flex;gap:10px;align-items:flex-start;font-weight:700;color:var(--wine);font-size:15px}
+.expertise svg{width:20px;height:20px;color:var(--burgundy);flex-shrink:0;margin-top:2px}
+
+/* Selected work */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:38px}
+.filter-btn{border:1.5px solid var(--rose);background:#fff;color:var(--wine);font-weight:800;font-size:14.5px;padding:10px 20px;border-radius:999px;cursor:pointer;transition:all .25s}
+.filter-btn:hover{border-color:var(--burgundy);color:var(--burgundy)}
+.filter-btn[aria-pressed="true"]{background:var(--burgundy);color:#fff;border-color:var(--burgundy)}
+.proj-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.proj{background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:0 6px 24px -14px rgba(59,23,37,.14);transition:transform .35s ease,box-shadow .35s ease;display:flex;flex-direction:column}
+.proj:hover{transform:translateY(-7px);box-shadow:var(--shadow)}
+.proj.featured{grid-column:1/-1;display:grid;grid-template-columns:1.05fr 1fr}
+.cover{position:relative;min-height:230px;overflow:hidden;display:flex;align-items:flex-end;padding:26px;color:#fff}
+.proj.featured .cover{min-height:100%}
+.cover-art{position:absolute;inset:0;transition:transform .6s ease}
+.proj:hover .cover-art{transform:scale(1.06)}
+.cover-1{background:linear-gradient(140deg,var(--wine),var(--burgundy) 58%,#B04A67)}
+.cover-2{background:linear-gradient(140deg,#2A0E1B,var(--burgundy) 55%,var(--rose))}
+.cover-3{background:linear-gradient(140deg,#4A1E30,#8E2A47 52%,#D98CA6)}
+.cover-4{background:linear-gradient(140deg,var(--wine),#6E1B38 55%,#C46A84)}
+.cover-5{background:linear-gradient(140deg,#57162C,var(--burgundy) 52%,var(--blush))}
+.cover-art::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.28) 1.4px,transparent 1.5px);background-size:24px 24px;mask-image:linear-gradient(200deg,black,transparent 62%);-webkit-mask-image:linear-gradient(200deg,black,transparent 62%)}
+.cover-glyph{position:absolute;right:8px;top:-28px;font-family:"Sora",sans-serif;font-weight:800;font-size:190px;line-height:1;color:rgba(255,255,255,.14)}
+.cover-icon{position:absolute;top:24px;left:26px;width:54px;height:54px;border-radius:16px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);display:grid;place-items:center}
+.cover-icon svg{width:27px;height:27px;color:#fff}
+.play{position:absolute;right:24px;bottom:24px;width:52px;height:52px;border-radius:50%;background:#fff;color:var(--burgundy);display:grid;place-items:center;box-shadow:0 14px 28px -12px rgba(59,23,37,.5)}
+.play svg{width:20px;height:20px;margin-left:3px}
+.cover-meta{position:relative;z-index:1}
+.cover-cat{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.4);font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:6px 13px;border-radius:999px}
+.proj-body{padding:30px;display:flex;flex-direction:column;flex:1}
+.proj-format{font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--burgundy);margin-bottom:10px}
+.proj h3{font-size:22px;line-height:1.3}
+.proj.featured h3{font-size:28px}
+.proj p.desc{margin-top:12px;font-size:15.5px;flex:1}
+.proj-foot{margin-top:24px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.view-btn{display:inline-flex;align-items:center;gap:9px;background:var(--blush);color:var(--wine);font-weight:800;font-size:14.5px;padding:12px 22px;border-radius:999px;border:1.5px solid transparent;cursor:pointer;transition:all .25s}
+.view-btn:hover{background:var(--burgundy);color:#fff;transform:translateY(-2px)}
+.view-btn svg{width:17px;height:17px}
+.proj-cat{font-weight:700;font-size:13.5px}
+
+/* Services */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.svc{background:var(--blush);border:1px solid var(--rose);border-radius:24px;padding:34px 30px;box-shadow:0 6px 24px -16px rgba(59,23,37,.25);transition:transform .3s ease,box-shadow .3s ease;position:relative;display:flex;flex-direction:column}
+.svc:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.svc h3{font-size:20px;margin-bottom:10px}
+.svc .svc-num{position:absolute;top:28px;right:28px;font-family:"Sora",sans-serif;font-weight:800;color:var(--burgundy);opacity:.45;font-size:15px}
+.svc p{color:#54424B;font-size:15.5px}
+.svc ul{list-style:none;padding:0;margin:18px 0 26px;display:grid;gap:10px;flex:1}
+.svc li{display:flex;gap:11px;font-size:15px;font-weight:700;color:var(--wine)}
+.svc li svg{width:20px;height:20px;color:var(--burgundy);flex-shrink:0;margin-top:2px}
+.svc .view-btn{align-self:flex-start;background:#fff}
+.svc .view-btn:hover{background:var(--burgundy)}
+
+/* Process */
+.process{position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:22px}
+.process::before{content:"";position:absolute;top:31px;left:10%;right:10%;height:2px;background:repeating-linear-gradient(90deg,var(--rose) 0 8px,transparent 8px 16px)}
+.step{text-align:center;position:relative;padding:0 6px}
+.step-icon{width:62px;height:62px;margin:0 auto 20px;border-radius:50%;background:#fff;border:2px solid var(--rose);color:var(--burgundy);display:grid;place-items:center;position:relative;z-index:1;box-shadow:var(--shadow-sm);transition:transform .3s,background .3s,color .3s}
+.step:hover .step-icon{transform:translateY(-5px);background:var(--burgundy);color:#fff}
+.step-icon svg{width:27px;height:27px}
+.step-num{font-size:13px;font-weight:800;letter-spacing:.18em;color:var(--burgundy)}
+.step h3{font-size:19px;margin:6px 0 10px}
+.step p{font-size:14.5px}
+
+/* Review and testimonials */
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.review-card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:32px 30px;box-shadow:0 6px 24px -16px rgba(59,23,37,.18);transition:transform .3s ease,box-shadow .3s ease}
+.review-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.review-card .review-icon{background:var(--blush)}
+.review-card h3{font-size:18.5px;margin-bottom:10px}
+.review-card p{font-size:15px}
+.review-card.wide{grid-column:span 1}
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.testi{background:var(--blush);border:1.5px dashed var(--rose);border-radius:24px;padding:34px 30px;text-align:left}
+.testi .quote-mark{font-family:"Sora",sans-serif;font-size:44px;line-height:1;color:var(--burgundy);font-weight:800}
+.testi p.feedback{font-size:16px;color:#54424B;margin:10px 0 24px}
+.testi-person{display:flex;align-items:center;gap:14px}
+.testi-avatar{width:50px;height:50px;border-radius:50%;background:#fff;border:1px solid var(--rose);color:var(--burgundy);display:grid;place-items:center;font-family:"Sora",sans-serif;font-weight:800;flex-shrink:0}
+.testi-person h3{font-size:15.5px}
+.testi-person p{font-size:13.5px}
+.testi-note{margin-top:28px;text-align:center;font-size:15px}
+.testi-note a{font-weight:800;text-decoration:underline}
+
+/* Contact and forms */
+.contact-grid{display:grid;grid-template-columns:.88fr 1.12fr;gap:56px;align-items:start}
+.channel{display:flex;gap:16px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 22px;margin-bottom:14px;transition:border-color .25s,transform .25s;color:var(--plum);width:100%;text-align:left;cursor:pointer}
+a.channel:hover,button.channel:hover{border-color:var(--burgundy);transform:translateY(-3px)}
+.channel-icon{width:50px;height:50px;border-radius:14px;background:var(--blush);color:var(--burgundy);display:grid;place-items:center;font-family:"Sora",sans-serif;font-weight:800;font-size:16px;flex-shrink:0}
+.channel-icon svg{width:24px;height:24px}
+.channel h3{font-size:16.5px}
+.channel p{font-size:14px;word-break:break-word}
+.channel .soon{margin-left:auto;font-size:12px;font-weight:800;letter-spacing:.05em;color:var(--burgundy);background:var(--blush);padding:5px 11px;border-radius:999px;white-space:nowrap}
+.form-card{background:#fff;border:1px solid var(--rose);border-radius:26px;padding:40px;box-shadow:var(--shadow)}
+.form-card h3{font-size:23px;margin-bottom:8px}
+.form-card .form-intro{font-size:15px;margin-bottom:26px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.field{margin-bottom:20px}
+.field label{display:block;font-weight:800;color:var(--wine);font-size:14.5px;margin-bottom:8px}
+.field label .opt{color:var(--plum);font-weight:600}
+.field input,.field select,.field textarea{width:100%;border:1.5px solid var(--line);border-radius:14px;padding:14px 16px;font-size:15.5px;color:var(--wine);background:var(--warm);transition:border-color .25s,background .25s;min-height:50px}
+.field textarea{min-height:140px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--burgundy);background:#fff;box-shadow:0 0 0 4px var(--blush)}
+.field .err{display:none;color:#9B1239;font-size:13.5px;font-weight:700;margin-top:7px}
+.field.invalid input,.field.invalid select,.field.invalid textarea{border-color:#E11D48}
+.field.invalid .err{display:block}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.form-note{font-size:13.5px;margin-top:16px}
+.form-success{display:none;background:var(--blush);border:1px solid var(--rose);border-radius:16px;padding:20px 22px;margin-top:22px;color:var(--wine)}
+.form-success.show{display:block}
+.form-success h4{font-size:17px;margin-bottom:6px}
+.form-success p{font-size:14.5px;color:#54424B}
+.form-success .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px;align-items:center}
+.copy-status{font-weight:800;color:var(--burgundy);font-size:14px}
+</style>
+</head>
+<body>
+<style>
+/* Footer */
+footer{background:var(--wine);color:#E9D5DE;padding:72px 0 0}
+.foot-grid{display:grid;grid-template-columns:1.35fr .8fr 1fr 1fr;gap:44px;padding-bottom:52px}
+.foot-brand{font-family:"Sora",sans-serif;font-weight:800;color:#fff;font-size:19px;letter-spacing:.12em}
+.foot-role{color:var(--rose);font-weight:700;font-size:14px;margin-top:8px}
+.foot-quote{margin-top:16px;font-size:16px;color:#fff;font-weight:600;max-width:360px}
+footer h4{color:#fff;font-size:14px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:18px}
+.foot-links{list-style:none;padding:0;margin:0;display:grid;gap:4px}
+.foot-links a,.foot-links button{color:#E9D5DE;font-weight:600;display:inline-flex;align-items:center;gap:10px;padding:7px 0;background:none;border:0;cursor:pointer;font-size:15px;text-align:left}
+.foot-links a:hover,.foot-links button:hover{color:#fff;text-decoration:underline}
+.foot-links .soc-badge{width:30px;height:30px;border-radius:9px;background:rgba(246,221,229,.14);border:1px solid rgba(232,184,200,.4);display:grid;place-items:center;font-size:12px;font-weight:800;color:var(--blush);flex-shrink:0}
+.foot-links .soc-badge svg{width:16px;height:16px}
+.foot-bar{border-top:1px solid rgba(232,184,200,.25);padding:24px 0 calc(24px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between;font-size:14px;color:#D8BCC8}
+
+/* Inner pages: services and projects */
+.page{padding:22px 0 96px}
+.page-hero{position:relative;overflow:hidden;border-radius:34px;background:linear-gradient(120deg,var(--blush) 0%,var(--blush-soft) 60%,var(--warm) 130%);border:1px solid var(--rose);padding:44px 56px 60px}
+.page-hero.dark{background:linear-gradient(135deg,var(--wine),var(--burgundy) 70%,#A83A5C);border-color:var(--wine);color:#F6DDE5}
+.page-hero.dark h1{color:#fff}
+.page-hero.dark .page-lede{color:#F1D9E2}
+.back-btn{display:inline-flex;align-items:center;gap:9px;background:#fff;border:1px solid var(--rose);color:var(--burgundy);font-weight:800;font-size:14.5px;padding:11px 20px;border-radius:999px;cursor:pointer;transition:all .25s}
+.back-btn:hover{background:var(--burgundy);color:#fff}
+.back-btn svg{width:17px;height:17px}
+.page-hero .kicker{margin-top:40px}
+.page-hero h1{font-size:clamp(32px,4.6vw,52px);font-weight:800;max-width:880px}
+.page-lede{font-size:18px;max-width:760px;margin-top:20px;color:#54424B}
+.page-tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.page-tags span{background:rgba(255,255,255,.75);border:1px solid var(--rose);color:var(--wine);padding:7px 15px;border-radius:999px;font-weight:800;font-size:13px}
+.page-hero.dark .page-tags span{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.4);color:#fff}
+.page-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.page-body{padding-top:72px}
+.page-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:start}
+.page-body h2{font-size:clamp(26px,3.4vw,36px);font-weight:800;margin-bottom:16px}
+.page-body .lede{font-size:17.5px}
+.page-body p+p{margin-top:16px}
+.page-section{margin-top:64px}
+.check-list{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:14px}
+.check-list li{display:flex;gap:13px;font-weight:600;color:var(--wine);font-size:16px}
+.check-list svg{width:23px;height:23px;color:var(--burgundy);flex-shrink:0;margin-top:1px}
+.problem-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}
+.problem{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px}
+.problem h3{font-size:17px;margin-bottom:8px}
+.problem p{font-size:14.5px}
+.approach-list{display:grid;gap:0;margin-top:28px}
+.approach-step{display:grid;grid-template-columns:56px 1fr;gap:20px;padding:22px 0;border-top:1px solid var(--line)}
+.approach-step:last-child{border-bottom:1px solid var(--line)}
+.approach-step .num{font-family:"Sora",sans-serif;font-weight:800;color:var(--burgundy);background:var(--blush);border:1px solid var(--rose);width:48px;height:48px;border-radius:50%;display:grid;place-items:center}
+.approach-step h3{font-size:18px;margin-bottom:6px}
+.approach-step p{font-size:15px}
+.sample-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:28px}
+.sample-mini{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column}
+.sample-mini .proj-format{margin-bottom:8px}
+.sample-mini h3{font-size:19px;line-height:1.35}
+.sample-mini p{font-size:14.5px;margin-top:10px;flex:1}
+.sample-mini .view-btn{margin-top:20px;align-self:flex-start}
+.faq-list{display:grid;gap:14px;margin-top:28px}
+.faq{background:#fff;border:1px solid var(--line);border-radius:18px;padding:6px 26px}
+.faq summary{cursor:pointer;font-family:"Sora",sans-serif;font-weight:700;color:var(--wine);font-size:16.5px;padding:18px 0;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:18px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:24px;color:var(--burgundy);font-weight:800;flex-shrink:0}
+.faq[open] summary::after{content:"−"}
+.faq p{padding:0 0 22px;font-size:15.5px}
+.side-card{background:var(--blush);border:1px solid var(--rose);border-radius:24px;padding:32px;position:sticky;top:100px}
+.side-card h3{font-size:20px;margin-bottom:12px}
+.side-card p{color:#54424B;font-size:15px}
+.side-card ul{list-style:none;padding:0;margin:20px 0 26px;display:grid;gap:11px}
+.side-card li{display:flex;gap:11px;font-weight:700;color:var(--wine);font-size:15px}
+.side-card li svg{width:20px;height:20px;color:var(--burgundy);flex-shrink:0;margin-top:2px}
+.side-card .btn{width:100%}
+.other-services{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.other-services a{background:#fff;border:1.5px solid var(--rose);color:var(--wine);font-weight:800;font-size:14.5px;padding:11px 20px;border-radius:999px;transition:all .25s}
+.other-services a:hover{border-color:var(--burgundy);color:var(--burgundy);background:var(--blush-soft)}
+.hire-band{margin-top:72px;background:var(--wine);border-radius:30px;padding:52px 56px;display:flex;flex-wrap:wrap;gap:28px;align-items:center;justify-content:space-between}
+.hire-band h2{color:#fff;font-size:clamp(26px,3.6vw,38px);max-width:640px}
+.hire-band p{color:#E9D5DE;margin-top:12px;max-width:640px;font-size:16.5px}
+.hire-band .btn{background:var(--blush);color:var(--wine)}
+.hire-band .btn:hover{background:#fff}
+.detail-nav{display:flex;flex-wrap:wrap;gap:14px;margin-top:56px;padding-top:36px;border-top:1px solid var(--line)}
+.sample-tools{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px;margin-top:28px}
+.sample-tools h3{font-size:19px;margin-bottom:8px}
+.sample-tools p{font-size:14.5px}
+.file-btn{display:inline-flex;align-items:center;gap:9px;background:var(--blush-soft);border:1.5px dashed var(--burgundy);color:var(--burgundy);font-weight:800;font-size:14.5px;padding:13px 20px;border-radius:14px;cursor:pointer;width:100%;justify-content:center;min-height:50px;margin-top:20px}
+.file-btn:hover{background:var(--blush)}
+.file-btn svg{width:18px;height:18px}
+.sample-status{font-size:13.5px;font-weight:700;color:var(--wine);margin-top:14px;word-break:break-word}
+.sample-status a{text-decoration:underline}
+
+/* Chat assistant */
+.chat-fab{position:fixed;right:22px;bottom:calc(22px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:95;width:62px;height:62px;border-radius:50%;border:2px solid var(--rose);background:var(--burgundy);color:#fff;cursor:pointer;display:grid;place-items:center;box-shadow:0 18px 36px -14px rgba(128,0,32,.8);transition:transform .25s,background .25s}
+.chat-fab:hover{background:var(--burgundy-dark);transform:translateY(-3px)}
+.chat-fab svg{width:28px;height:28px}
+.chat-fab .fab-dot{position:absolute;top:2px;right:2px;width:14px;height:14px;border-radius:50%;background:var(--blush);border:2px solid var(--warm)}
+.chat-panel{position:fixed;right:22px;bottom:calc(98px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:96;width:min(380px,calc(100vw - 32px));max-height:min(600px,calc(100dvh - 150px));background:#fff;border:1px solid var(--rose);border-radius:26px;box-shadow:var(--shadow);display:flex;flex-direction:column;overflow:hidden;opacity:0;visibility:hidden;transform:translateY(16px);transition:opacity .3s ease,transform .3s ease,visibility .3s}
+.chat-panel.open{opacity:1;visibility:visible;transform:none}
+.chat-head{background:linear-gradient(135deg,var(--burgundy),var(--wine));color:#fff;padding:20px 22px;display:flex;gap:14px;align-items:center}
+.chat-head .avatar{width:46px;height:46px;border-radius:50%;background:var(--blush);color:var(--burgundy);display:grid;place-items:center;font-family:"Sora",sans-serif;font-weight:800;flex-shrink:0}
+.chat-head h3{color:#fff;font-size:16.5px}
+.chat-head p{color:#F1D9E2;font-size:13px}
+.chat-close{margin-left:auto;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.4);color:#fff;width:40px;height:40px;border-radius:50%;cursor:pointer;display:grid;place-items:center;flex-shrink:0}
+.chat-close svg{width:18px;height:18px}
+.chat-head,.chat-form{flex-shrink:0}
+.chat-body{padding:20px;overflow-y:auto;display:flex;flex-direction:column;gap:14px;background:var(--warm);flex:1;min-height:0}
+.msg{max-width:88%;padding:13px 17px;border-radius:18px;font-size:14.5px;line-height:1.55}
+.msg.bot{background:var(--blush);color:var(--wine);border-bottom-left-radius:6px;align-self:flex-start}
+.msg.user{background:var(--burgundy);color:#fff;border-bottom-right-radius:6px;align-self:flex-end}
+.msg a{font-weight:800;text-decoration:underline;color:var(--burgundy)}
+.chat-chips{display:flex;flex-wrap:wrap;gap:8px;padding:0 20px 14px;background:var(--warm);max-height:100px;overflow-y:auto;flex-shrink:0}
+.chip-btn{background:#fff;border:1.5px solid var(--rose);color:var(--burgundy);font-weight:800;font-size:13.5px;padding:10px 16px;border-radius:999px;cursor:pointer;transition:all .25s;text-align:left}
+.chip-btn:hover{background:var(--blush);border-color:var(--burgundy)}
+.chat-form{display:flex;gap:10px;padding:14px;border-top:1px solid var(--line);background:#fff}
+.chat-form input{flex:1;border:1.5px solid var(--line);border-radius:999px;padding:12px 18px;font-size:14.5px;color:var(--wine);background:var(--warm);min-width:0}
+.chat-form input:focus{outline:none;border-color:var(--burgundy);box-shadow:0 0 0 3px var(--blush)}
+.chat-send{width:48px;height:48px;border-radius:50%;border:0;background:var(--burgundy);color:#fff;cursor:pointer;display:grid;place-items:center;flex-shrink:0}
+.chat-send:hover{background:var(--burgundy-dark)}
+.chat-send svg{width:20px;height:20px}
+
+/* Toast */
+.toast{position:fixed;left:50%;bottom:calc(28px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));transform:translate(-50%,20px);z-index:110;background:var(--wine);color:#fff;font-weight:700;font-size:14.5px;padding:15px 24px;border-radius:16px;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:all .3s ease;max-width:min(480px,calc(100vw - 40px));text-align:center}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.toast a{color:var(--blush);text-decoration:underline;font-weight:800}
+
+/* Responsive */
+@media(max-width:1080px){
+  .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--warm);flex-direction:column;align-items:stretch;gap:2px;padding:14px 20px 22px;border-bottom:1px solid var(--line);box-shadow:var(--shadow);max-height:calc(100dvh - 72px);overflow-y:auto}
+  .nav-links.open{display:flex}
+  .nav-links a,.drop-btn{padding:13px 6px;width:100%;justify-content:space-between}
+  .nav-links>li{border-bottom:1px solid var(--blush)}
+  .drop{position:static;transform:none;opacity:1;visibility:visible;display:none;box-shadow:none;border:0;background:var(--blush-soft);border-radius:14px;margin:2px 0 12px;min-width:0}
+  .has-drop.open .drop{display:block;transform:none}
+  .menu-btn{display:grid}
+  .btn-nav{display:none}
+  .hero-in{grid-template-columns:1fr;padding:52px 36px 64px;gap:64px}
+  .portrait-zone{width:min(420px,92%)}
+  .svc-grid,.review-grid,.testi-grid{grid-template-columns:1fr 1fr}
+  .process{grid-template-columns:1fr;gap:34px;max-width:540px;margin-inline:auto}
+  .process::before{left:31px;right:auto;top:8px;bottom:8px;width:2px;height:auto;background:repeating-linear-gradient(180deg,var(--rose) 0 8px,transparent 8px 16px)}
+  .step{text-align:left;display:grid;grid-template-columns:62px 1fr;column-gap:22px}
+  .step-icon{margin:0}
+  .contact-grid,.page-grid{grid-template-columns:1fr;gap:48px}
+  .side-card{position:static}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:680px){
+  section{padding:72px 0}
+  .wrap{width:calc(100% - 36px)}
+  .brand-sub{display:none}
+  .hero-in{padding:44px 24px 56px}
+  .hero h1{font-size:36px}
+  .hero-cta .btn{flex:1 1 100%}
+  .chip-spec{left:2px;bottom:-18px}
+  .chip-script{right:2px;top:14px}
+  .float-chip{font-size:12.5px;padding:9px 14px}
+  .about-grid,.svc-grid,.proj-grid,.review-grid,.testi-grid,.form-row,.problem-grid,.sample-grid{grid-template-columns:1fr}
+  .expertise{grid-template-columns:1fr}
+  .proj.featured{grid-template-columns:1fr}
+  .proj.featured .cover{min-height:230px}
+  .form-card{padding:28px 22px}
+  .foot-grid{grid-template-columns:1fr;gap:36px}
+  .channel .soon{display:none}
+  .page-hero{padding:32px 24px 44px}
+  .hire-band{padding:40px 28px}
+  .chat-panel{right:16px}
+  .chat-fab{right:16px}
+}
+
+/* Expanded portfolio pages */
+.nav-in{gap:18px}
+.nav-links{gap:12px}
+.btn-nav{display:none}
+.nav-links a,.drop-btn{font-size:13.8px;white-space:nowrap}
+.drop{max-height:min(72vh,640px);overflow-y:auto;min-width:330px}
+.portrait{padding:0;background:var(--blush)}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:center 18%;display:block}
+.portrait-caption{position:absolute;left:18px;right:18px;bottom:18px;background:rgba(59,23,37,.88);color:#fff;border:1px solid rgba(255,255,255,.25);border-radius:16px;padding:14px 18px;text-align:left;backdrop-filter:blur(8px)}
+.portrait-caption strong{display:block;font-family:"Sora",sans-serif;font-size:17px}
+.portrait-caption span{display:block;color:#F6DDE5;font-size:13.5px;font-weight:700;margin-top:2px}
+.audience-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.audience-card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:32px;box-shadow:0 6px 24px -16px rgba(59,23,37,.16)}
+.audience-card h3{font-size:20px;margin-bottom:10px}
+.audience-card p{font-size:15.5px}
+.section-action{display:flex;justify-content:center;margin-top:42px}
+.case-band{background:linear-gradient(135deg,var(--wine),var(--burgundy) 72%,#9B3558);border-radius:32px;padding:56px;color:#F6DDE5;display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center;overflow:hidden;position:relative}
+.case-band h2{color:#fff;font-size:clamp(30px,4vw,44px)}
+.case-band p{margin-top:16px;font-size:17px;color:#F1D9E2}
+.case-band .kicker{color:#F6DDE5}
+.case-points{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);border-radius:22px;padding:28px}
+.case-points h3{color:#fff;font-size:19px;margin-bottom:16px}
+.case-points ul{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.case-points li{display:flex;gap:11px;color:#fff;font-weight:700;font-size:15px}
+.case-points svg{width:20px;height:20px;flex-shrink:0;margin-top:2px}
+.case-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.case-actions .btn-primary{background:#fff;color:var(--burgundy);box-shadow:none}
+.case-actions .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.page-hero-split{display:grid;grid-template-columns:.82fr 1.18fr;gap:52px;align-items:center}
+.about-portrait{margin:0;border-radius:28px;overflow:hidden;border:1px solid var(--rose);box-shadow:var(--shadow);aspect-ratio:4/5;background:var(--blush)}
+.about-portrait img{width:100%;height:100%;object-fit:cover;object-position:center 16%;display:block}
+.about-hero-copy .kicker{margin-top:0}
+.about-hero-copy h1{font-size:clamp(34px,4.6vw,54px)}
+.about-hero-copy .page-lede{max-width:680px}
+.proj-grid.compact{grid-template-columns:repeat(3,1fr);gap:24px}
+.proj-grid.compact .cover{min-height:178px;padding:20px}
+.proj-grid.compact .cover-glyph{font-size:128px;top:-18px}
+.proj-grid.compact .cover-icon{top:18px;left:20px;width:46px;height:46px}
+.proj-grid.compact .play{width:44px;height:44px;right:18px;bottom:18px}
+.proj-grid.compact .proj-body{padding:24px}
+.proj-grid.compact h3{font-size:20px}
+.sample-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.sample-actions a{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:14px;padding:10px 16px;border-radius:999px;background:var(--blush);color:var(--wine);border:1px solid var(--rose)}
+.sample-actions a:hover{background:var(--burgundy);color:#fff}
+.sample-actions svg{width:16px;height:16px}
+.library-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px}
+.file-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;display:flex;flex-direction:column;box-shadow:0 6px 22px -16px rgba(59,23,37,.18)}
+.file-card h3{font-size:18px;line-height:1.35;margin-top:14px}
+.file-card p{font-size:14.5px;margin-top:9px;flex:1}
+.file-meta{display:flex;align-items:center;gap:10px;color:var(--burgundy);font-weight:800;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase}
+.file-meta svg{width:20px;height:20px}
+.page-form-section{margin-top:76px;background:var(--blush-soft);border:1px solid var(--line);border-radius:30px;padding:52px}
+.page-form-section h2{font-size:clamp(28px,3.6vw,40px)}
+.case-layout{display:grid;grid-template-columns:1.18fr .82fr;gap:56px;align-items:start}
+.case-step{display:grid;grid-template-columns:54px 1fr;gap:20px;padding:26px 0;border-top:1px solid var(--line)}
+.case-step:last-child{border-bottom:1px solid var(--line)}
+.case-step .num{width:46px;height:46px;border-radius:50%;background:var(--burgundy);color:#fff;display:grid;place-items:center;font-family:"Sora",sans-serif;font-weight:800}
+.case-step h3{font-size:20px;margin-bottom:8px}
+.case-step p{font-size:15.5px}
+.foot-links.services-list{grid-template-columns:1fr 1fr;column-gap:18px}
+@media(max-width:1320px){.btn-nav{display:none}.brand-sub{display:none}}
+@media(max-width:1080px){
+ .audience-grid,.library-grid{grid-template-columns:1fr 1fr}
+ .proj-grid.compact{grid-template-columns:1fr 1fr}
+ .case-band,.page-hero-split,.case-layout{grid-template-columns:1fr}
+ .about-portrait{width:min(430px,100%);margin-inline:auto}
+ .drop{max-height:none}
+}
+@media(max-width:680px){
+ .audience-grid,.library-grid,.proj-grid.compact{grid-template-columns:1fr}
+ .case-band{padding:38px 26px}
+ .page-form-section{padding:34px 22px}
+ .foot-links.services-list{grid-template-columns:1fr}
+ .portrait-caption{left:12px;right:12px;bottom:12px}
+}
+
+
+.brand{gap:13px}
+.brand-logo{width:86px;height:54px;object-fit:contain;background:#050505;border:1px solid rgba(128,0,32,.35);border-radius:14px;padding:3px 6px;box-shadow:0 10px 24px -14px rgba(59,23,37,.75);flex-shrink:0}
+.foot-logo{display:block;width:min(330px,100%);height:auto;object-fit:contain;background:#050505;border:1px solid rgba(232,184,200,.35);border-radius:20px;padding:10px 14px;margin-bottom:20px}
+@media(max-width:680px){
+ .brand{gap:10px}
+ .brand-logo{width:70px;height:46px;border-radius:12px;padding:2px 5px}
+ .brand-name{font-size:12.5px;letter-spacing:.1em}
+}
+
+
+.nav .wrap{width:min(1360px,100% - 32px)}
+.btn-nav{display:inline-flex;padding:9px 19px;font-size:14px}
+@media(max-width:1400px){.brand-sub{display:none}}
+@media(max-width:1240px){.btn-nav{display:none}}
+
+
+@media(max-width:1240px) and (min-width:1081px){
+ .nav-in{gap:10px}.nav-links{gap:8px}.nav-links a,.drop-btn{font-size:12.8px}
+ .brand-logo{width:70px;height:46px}.brand-name{font-size:12px}
+ .btn-nav{display:inline-flex;padding:8px 14px;font-size:13px}
+}
+@media(max-width:1080px){
+ .btn-nav{display:inline-flex;margin-left:auto;padding:9px 16px;font-size:13.5px}
+ .menu-btn{margin-left:10px}
+}
+@media(max-width:680px){
+ .brand{gap:8px}.brand-logo{width:62px;height:42px}
+ .brand-name{font-size:11.5px;letter-spacing:.08em}
+ .btn-nav{padding:8px 13px;font-size:13px}
+ .menu-btn{width:42px;height:42px;margin-left:8px}
+ .nav-in{gap:10px}
+}
+
+
+/* Larger home portrait */
+.hero-in{grid-template-columns:.96fr 1.04fr;gap:48px;padding:60px 52px 74px}
+.hero h1{font-size:clamp(36px,4.4vw,56px)}
+.portrait-zone{width:min(525px,100%)}
+.portrait{aspect-ratio:4/4.85}
+.chip-spec{left:-22px}
+.chip-script{right:-14px}
+
+/* Sample cover pictures */
+.cover{padding:0;min-height:0;aspect-ratio:16/8.4;display:block;background:var(--wine)}
+.cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}
+.proj:hover .cover img{transform:scale(1.05)}
+.proj.featured .cover{aspect-ratio:auto;min-height:100%}
+.cover .cover-cat{position:absolute;left:18px;bottom:18px;z-index:1;background:rgba(59,23,37,.85);border-color:rgba(255,255,255,.45);color:#fff;backdrop-filter:blur(6px)}
+.proj-grid.compact .cover{min-height:0;aspect-ratio:16/9}
+.file-card{padding:0;overflow:hidden}
+.file-cover{width:100%;height:auto;aspect-ratio:16/8;object-fit:cover;display:block}
+.file-body{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1}
+.sample-mini{padding:0;overflow:hidden}
+.sample-mini img{width:100%;height:auto;aspect-ratio:16/8;object-fit:cover;display:block}
+.sample-mini-body{padding:24px 26px 26px;display:flex;flex-direction:column;flex:1}
+.sample-mini-body p{flex:1}
+
+/* Home case study showcase */
+.case-showcase{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.case-showcase h2{font-size:clamp(30px,4vw,44px);font-weight:800}
+.case-showcase .show-lede{margin-top:18px;font-size:17.5px}
+.case-showcase ul{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:13px}
+.case-showcase li{display:flex;gap:12px;font-weight:700;color:var(--wine);font-size:16px}
+.case-showcase li svg{width:22px;height:22px;color:var(--burgundy);flex-shrink:0;margin-top:2px}
+.case-showcase .case-actions .btn-ghost{background:#fff;color:var(--wine);border-color:var(--rose)}
+.case-showcase .case-actions .btn-ghost:hover{background:var(--burgundy);color:#fff;border-color:var(--burgundy)}
+.cover-stack{position:relative;min-height:420px}
+.cover-stack img{position:absolute;width:74%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:20px;border:4px solid #fff;box-shadow:var(--shadow)}
+.cover-stack img:nth-child(1){top:0;left:0;transform:rotate(-3deg)}
+.cover-stack img:nth-child(2){top:118px;right:0;transform:rotate(2.5deg);z-index:2}
+.cover-stack img:nth-child(3){bottom:0;left:9%;transform:rotate(-1.5deg);z-index:3}
+
+/* Per sample case study */
+.project-hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.project-cover{margin:0}
+.project-cover img{width:100%;height:auto;aspect-ratio:16/10.5;object-fit:cover;display:block;border-radius:24px;border:1px solid rgba(255,255,255,.45);box-shadow:0 28px 55px -24px rgba(0,0,0,.65)}
+.case-study h3.cs-sub{font-size:21px;margin:34px 0 10px}
+.case-study h3.cs-sub:first-of-type{margin-top:26px}
+.cs-shows{background:var(--blush);border:1px solid var(--rose);border-radius:22px;padding:28px 30px;margin-top:38px}
+.cs-shows h3{font-size:20px;margin-bottom:14px}
+.cs-shows ul{list-style:none;padding:0;margin:0;display:grid;gap:11px}
+.cs-shows li{display:flex;gap:11px;font-weight:700;color:var(--wine);font-size:15.5px}
+.cs-shows li svg{width:21px;height:21px;color:var(--burgundy);flex-shrink:0;margin-top:2px}
+.glance-row{margin-top:10px}
+.glance-row strong{color:var(--wine)}
+
+/* Footer: deliberately different from every other section */
+footer{background:#160710;color:#E9D5DE;position:relative;overflow:hidden;padding-top:84px}
+footer::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:linear-gradient(90deg,var(--burgundy),#D98CA6 38%,#F2C4A0 55%,#D98CA6 72%,var(--burgundy))}
+footer::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(232,184,200,.13) 1.2px,transparent 1.3px);background-size:30px 30px;mask-image:linear-gradient(180deg,black,transparent 46%);-webkit-mask-image:linear-gradient(180deg,black,transparent 46%);pointer-events:none}
+footer .wrap{position:relative;z-index:1}
+.foot-logo{width:min(340px,100%);background:#050505;border:1px solid rgba(232,184,200,.45);border-radius:20px;padding:12px 16px;margin-bottom:18px;box-shadow:0 22px 44px -22px rgba(0,0,0,.85)}
+footer h4{color:#EFC3A8;letter-spacing:.2em}
+.foot-links a:hover,.foot-links button:hover{color:#F6DDE5}
+.foot-giant{font-family:"Sora",sans-serif;font-weight:800;font-size:clamp(22px,6vw,92px);line-height:1;letter-spacing:.03em;text-align:center;white-space:nowrap;color:transparent;-webkit-text-stroke:1.5px rgba(232,184,200,.34);padding:6px 0 34px;user-select:none}
+.foot-bar{border-top-color:rgba(232,184,200,.18)}
+.foot-bar a{color:#F6DDE5;font-weight:800}
+.foot-bar a:hover{text-decoration:underline}
+
+@media(max-width:1080px){
+  .hero-in{grid-template-columns:1fr;padding:52px 36px 68px}
+  .portrait-zone{width:min(475px,94%)}
+  .case-showcase,.project-hero-grid{grid-template-columns:1fr}
+  .cover-stack{min-height:400px;max-width:560px;width:100%;margin-inline:auto}
+}
+@media(max-width:680px){
+  .hero-in{padding:44px 24px 60px}
+  .portrait-zone{width:100%}
+  .chip-spec{left:2px}
+  .chip-script{right:2px}
+  .cover-stack{min-height:320px}
+  .cover-stack img{width:80%}
+  .cover-stack img:nth-child(2){top:92px}
+  .foot-giant{-webkit-text-stroke-width:1px}
+}
+
+
+/* Motion: gentle, purposeful animation */
+html.motion .reveal{opacity:0;transition:opacity .7s ease,transform .7s cubic-bezier(.22,.61,.36,1)}
+html.motion .reveal.in{opacity:1}
+.audience-grid .reveal:nth-child(2){transition-delay:.1s}
+.audience-grid .reveal:nth-child(3){transition-delay:.2s}
+.contact-grid .reveal:nth-child(2){transition-delay:.12s}
+.rise{opacity:0}
+.rise.in{opacity:1;animation:riseIn .75s cubic-bezier(.22,.61,.36,1) backwards;animation-delay:var(--d,0ms)}
+@keyframes riseIn{from{opacity:0;transform:translateY(26px)}}
+.page{animation:pageIn .5s cubic-bezier(.22,.61,.36,1) backwards}
+@keyframes pageIn{from{opacity:0;transform:translateY(14px)}}
+.hero-in>div:first-child>*{animation:heroUp .85s cubic-bezier(.22,.61,.36,1) backwards}
+.hero-in>div:first-child>*:nth-child(1){animation-delay:.05s}
+.hero-in>div:first-child>*:nth-child(2){animation-delay:.16s}
+.hero-in>div:first-child>*:nth-child(3){animation-delay:.3s}
+.hero-in>div:first-child>*:nth-child(4){animation-delay:.38s}
+.hero-in>div:first-child>*:nth-child(5){animation-delay:.48s}
+.hero-in>div:first-child>*:nth-child(6){animation-delay:.6s}
+.hero-in>div:first-child>*:nth-child(7){animation-delay:.72s}
+.hero-in>div:first-child>*:nth-child(8){animation-delay:.82s}
+@keyframes heroUp{from{opacity:0;transform:translateY(26px)}}
+.portrait{animation:portraitIn 1.1s .25s cubic-bezier(.22,.61,.36,1) backwards}
+@keyframes portraitIn{from{opacity:0;transform:translateY(32px) scale(.97)}}
+.portrait img{animation:portraitZoom 18s ease-in-out infinite alternate;transform-origin:center 30%}
+@keyframes portraitZoom{from{transform:scale(1)}to{transform:scale(1.045)}}
+.hero-glow{animation:glowDrift 14s ease-in-out infinite alternate}
+@keyframes glowDrift{from{transform:translate(0,0)}to{transform:translate(-46px,34px)}}
+.eyebrow .dot{animation:dotPulse 2.6s ease-in-out infinite}
+@keyframes dotPulse{0%,100%{box-shadow:0 0 0 4px var(--blush)}50%{box-shadow:0 0 0 8px rgba(232,184,200,.4)}}
+.strip:hover .strip-track{animation-play-state:paused}
+.btn svg,.view-btn svg,.back-btn svg,.sample-actions svg{transition:transform .25s ease}
+.btn:hover svg,.view-btn:hover svg,.sample-actions a:hover svg{transform:translateX(3px)}
+.back-btn:hover svg{transform:translateX(-3px)}
+.cover img{transition:transform .9s cubic-bezier(.22,.61,.36,1)}
+.proj:hover .cover img{transform:scale(1.07)}
+.cover::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(115deg,transparent 32%,rgba(255,255,255,.26) 48%,transparent 64%);transform:translateX(-130%);transition:transform .9s ease;pointer-events:none}
+.proj:hover .cover::after{transform:translateX(130%)}
+.cover .cover-cat{z-index:2}
+.file-cover,.sample-mini img{transition:transform .8s cubic-bezier(.22,.61,.36,1)}
+.file-card:hover .file-cover,.sample-mini:hover img{transform:scale(1.05)}
+.project-cover{overflow:hidden;border-radius:24px}
+.project-cover img{transition:transform .9s cubic-bezier(.22,.61,.36,1)}
+.project-cover:hover img{transform:scale(1.04)}
+.cover-stack img:nth-child(1){animation:stackFloat1 7s ease-in-out infinite}
+.cover-stack img:nth-child(2){animation:stackFloat2 8s ease-in-out infinite}
+.cover-stack img:nth-child(3){animation:stackFloat3 7.5s ease-in-out infinite}
+@keyframes stackFloat1{0%,100%{transform:rotate(-3deg) translateY(0)}50%{transform:rotate(-3deg) translateY(-9px)}}
+@keyframes stackFloat2{0%,100%{transform:rotate(2.5deg) translateY(0)}50%{transform:rotate(2.5deg) translateY(-11px)}}
+@keyframes stackFloat3{0%,100%{transform:rotate(-1.5deg) translateY(0)}50%{transform:rotate(-1.5deg) translateY(-8px)}}
+.process::before{background-size:16px 2px;animation:processFlow 1.4s linear infinite}
+@keyframes processFlow{to{background-position-x:16px}}
+@media(max-width:1080px){
+  .process::before{background-size:2px 16px;animation-name:processFlowY}
+  @keyframes processFlowY{to{background-position-y:16px}}
+}
+.faq summary::after{transition:transform .3s ease}
+.faq[open] summary::after{content:"+";transform:rotate(45deg)}
+.msg{animation:msgIn .35s ease backwards}
+@keyframes msgIn{from{opacity:0;transform:translateY(8px)}}
+.chat-fab::after{content:"";position:absolute;inset:-2px;border-radius:50%;border:2px solid rgba(128,0,32,.45);animation:fabPulse 3.2s ease-out infinite;pointer-events:none}
+@keyframes fabPulse{0%{transform:scale(1);opacity:.7}55%,100%{transform:scale(1.38);opacity:0}}
+.nav{transition:box-shadow .3s ease}
+.nav.scrolled{box-shadow:0 14px 32px -20px rgba(59,23,37,.4)}
+.brand-logo{transition:transform .3s ease}
+.brand:hover .brand-logo{transform:translateY(-2px)}
+
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .reveal,.rise{opacity:1!important;transform:none}
+  .cover::after{display:none}
+}
+</style>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#home" aria-label="Goodness Augustine, home">
+      <img class="brand-logo" src="assets/asset-002.jpg" alt="Goodness Augustine rose gold GA logo" width="560" height="337">
+      <span>
+        <span class="brand-name">GOODNESS AUGUSTINE</span><br>
+        <span class="brand-sub">Technical Writer and Scriptwriter</span>
+      </span>
+    </a>
+    <ul class="nav-links" id="navLinks" aria-label="Main navigation">
+      <li><a href="#home" data-nav="home">Home</a></li>
+      <li><a href="#about" data-nav="about">About</a></li>
+      <li><a href="#work" data-nav="work">Selected Work</a></li>
+      <li class="has-drop" id="servicesDrop">
+        <button class="drop-btn" id="dropBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="servicesMenu">Services
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <ul class="drop" id="servicesMenu"></ul>
+      </li>
+      <li><a href="#process" data-nav="process">Process</a></li>
+      <li><a href="#reviews" data-nav="reviews">Reviews</a></li>
+      <li><a href="#testimonials" data-nav="testimonials">Testimonials</a></li>
+      <li><a href="#contact" data-nav="contact">Contact</a></li>
+    </ul>
+    <a class="btn btn-primary btn-nav" href="#contact">Hire Me</a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="homeView">
+<!-- 1. Hero -->
+<div class="hero" id="home">
+  <div class="wrap">
+    <div class="hero-panel">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-in">
+        <div>
+          <span class="eyebrow"><span class="dot"></span>HELLO, I AM GOODNESS AUGUSTINE</span>
+          <h1>Technical Writer and YouTube Scriptwriter Helping <span class="hl">Technology</span> Make <span class="hl">Sense.</span></h1>
+          <p class="hero-name">Goodness Augustine</p>
+          <p class="hero-role">Technical Writer and YouTube Scriptwriter, specializing in AI, SaaS and Technology</p>
+          <p class="hero-lede">I turn complex AI, SaaS and technology concepts into clear, engaging content. From technical articles and software explainers to YouTube scripts, book trailer scripts, website copy and ebooks, I write words that educate your audience and communicate your ideas with confidence.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#work">Explore My Work
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="btn btn-wine" href="#contact">Hire Me</a>
+          </div>
+          <div class="hero-proof">
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Research based writing</span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Clear technical communication</span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Stories audiences finish</span>
+          </div>
+          <button class="resume-link" id="resumeBtn" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4.5-4.5M12 15 7.5 10.5M4 19h16"/></svg>
+            Download my resume</button>
+        </div>
+        <div class="portrait-zone">
+          <div class="float-chip chip-script" aria-hidden="true">
+            <span class="chip-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="4"/><path d="m10 9.5 5 2.5-5 2.5z"/></svg></span>
+            <span>YouTube Scripts</span>
+          </div>
+          <figure class="portrait">
+            <img src="assets/asset-003.jpg" alt="Portrait of Goodness Augustine in a burgundy blazer" width="900" height="1080" fetchpriority="high">
+            <figcaption class="portrait-caption"><strong>Goodness Augustine</strong><span>Technical Writer and YouTube Scriptwriter</span></figcaption>
+          </figure>
+          <div class="float-chip chip-spec">
+            <span class="chip-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 4.6L18.5 9l-4.6 1.9L12 15.5l-1.9-4.6L5.5 9l4.6-1.4z"/></svg></span>
+            <span>AI, SaaS, Technology and Books<small>Clear content, engaging stories</small></span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="strip" aria-hidden="true">
+      <div class="strip-track" id="stripTrack">
+        <span>Technical Writing <i></i></span><span>YouTube Scriptwriting <i></i></span><span>Book Trailer Scripts <i></i></span><span>Artificial Intelligence <i></i></span><span>SaaS Content Writing <i></i></span><span>Website Copywriting <i></i></span><span>Articles and Ebooks <i></i></span><span>Editing and Proofreading <i></i></span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Home highlights -->
+<section>
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Writing That Works</span>
+      <h2>Clear Words for Brands, Creators and Authors</h2>
+      <p>Whether you are explaining software, building a YouTube channel or launching a book, I shape research and ideas into writing your audience can understand, trust and act on.</p>
+    </div>
+    <div class="audience-grid">
+      <article class="audience-card reveal"><h3>For Technology and SaaS Brands</h3><p>Technical articles, product explainers, tutorials, website copy and documentation that turn complex features into clear customer value.</p></article>
+      <article class="audience-card reveal"><h3>For YouTube Creators</h3><p>Educational, documentary, entertainment and short form scripts with strong hooks, careful research and structure built to hold attention.</p></article>
+      <article class="audience-card reveal"><h3>For Authors and Businesses</h3><p>Book trailer scripts, ebooks, articles, newsletters, case studies and brand stories written in a voice that sounds human and credible.</p></article>
+    </div>
+    <div class="section-action reveal"><a class="btn btn-ghost" href="#about">More About Me</a></div>
+  </div>
+</section>
+
+<section class="blush-band">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Selected Work</span>
+      <h2>Featured Writing Samples</h2>
+      <p>Explore real samples from my portfolio, including AI explainers, business documentary writing, history storytelling and magazine features. Every sample has its own cover picture and case study, with the source file attached.</p>
+    </div>
+    <div class="proj-grid" id="featuredGrid"></div>
+    <div class="section-action reveal"><a class="btn btn-primary" href="#work">View All Samples</a></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="kicker">Services</span>
+      <h2>Everything Concerning Writing</h2>
+      <p>Choose a focused service or combine formats for a launch, channel or campaign. Each service has its own page with deliverables, workflow, samples, questions and an inquiry form.</p>
+    </div>
+    <div class="svc-grid" id="homeSvcGrid"></div>
+    <div class="section-action reveal"><a class="btn btn-primary" href="#services">View All Writing Services</a></div>
+  </div>
+</section>
+
+<section class="blush-band">
+  <div class="wrap">
+    <div class="case-showcase">
+      <div class="reveal">
+        <span class="kicker">Case Studies</span>
+        <h2>Every Sample Carries Its Own Case Study</h2>
+        <p class="show-lede">There is no single case study page here. Open any sample and you will find its own case study inside: the writing challenge, how I approached it, what the writing covers and what the sample shows about working with me.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>The challenge behind each piece of writing</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>The research, structure and storytelling choices</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>What each sample proves, with no invented results</span></li>
+        </ul>
+        <div class="case-actions">
+          <a class="btn btn-primary" href="#work">Browse Samples and Case Studies</a>
+          <a class="btn btn-ghost" href="#project-how-costco-makes-billions">Start With the Costco Case Study</a>
+        </div>
+      </div>
+      <div class="cover-stack reveal" aria-hidden="true">
+        <img src="assets/asset-004.jpg" alt="" width="1200" height="675" loading="lazy">
+        <img src="assets/asset-005.jpg" alt="" width="1200" height="675" loading="lazy">
+        <img src="assets/asset-006.jpg" alt="" width="1200" height="675" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="kicker">Process</span>
+      <h2>From Research to Publication</h2>
+      <p>A clear and dependable workflow, so you always know what stage your project is at and what comes next.</p>
+    </div>
+    <div class="process" id="processGrid"></div>
+    <div class="section-action reveal"><a class="btn btn-ghost" href="#process">See the Full Process</a></div>
+  </div>
+</section>
+
+<section id="home-contact" class="blush-band">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Contact</span>
+      <h2>Have a Project in Mind? Let Us Make It Happen.</h2>
+      <p>Tell me what you are creating, who it is for and when you need it. I will reply with questions, next steps and a clear plan.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="reveal" id="channelList"></div>
+      <div class="reveal" data-form-slot="home"></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- Dedicated navigation page view -->
+<main id="pageView" hidden></main>
+
+<!-- Dedicated service page view -->
+<main id="serviceView" hidden></main>
+
+<!-- Dedicated project page view -->
+<main id="projectView" hidden></main>
+
+<!-- 9. Footer -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <img class="foot-logo" src="assets/asset-007.jpg" alt="Goodness Augustine rose gold logo" width="1000" height="460">
+        <p class="foot-role">Technical Writer and YouTube Scriptwriter | AI, SaaS, Technology and Books</p>
+        <p class="foot-quote">Making complex ideas clear through powerful writing.</p>
+      </div>
+      <nav aria-label="Footer quick links">
+        <h4>Quick Links</h4>
+        <ul class="foot-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#work">Selected Work</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Footer services links">
+        <h4>Services</h4>
+        <ul class="foot-links services-list" id="footServices"></ul>
+      </nav>
+      <div>
+        <h4>Connect</h4>
+        <ul class="foot-links" id="footSocials"></ul>
+      </div>
+    </div>
+    <p class="foot-giant" aria-hidden="true">GOODNESS AUGUSTINE</p>
+    <div class="foot-bar">
+      <span>&copy; <span id="year"></span> Goodness Augustine. All rights reserved.</span>
+      <span>Technical Writing, YouTube and Book Trailer Scripts, Articles, Copy and Editing</span>
+      <a href="#home">Back to Top</a>
+    </div>
+  </div>
+</footer>
+
+<!-- Chat assistant -->
+<button class="chat-fab" id="chatFab" type="button" aria-label="Open chat assistant" aria-expanded="false" aria-controls="chatPanel">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+  <span class="fab-dot" aria-hidden="true"></span>
+</button>
+<div class="chat-panel" id="chatPanel" role="dialog" aria-label="Chat assistant" aria-hidden="true">
+  <div class="chat-head">
+    <span class="avatar" aria-hidden="true">GA</span>
+    <span>
+      <h3>Goodness Augustine</h3>
+      <p>Quick answers about services, work and hiring</p>
+    </span>
+    <button class="chat-close" id="chatClose" type="button" aria-label="Close chat assistant">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+  <div class="chat-body" id="chatBody" aria-live="polite"></div>
+  <div class="chat-chips" id="chatChips"></div>
+  <form class="chat-form" id="chatForm">
+    <input id="chatInput" type="text" placeholder="Ask about services or hiring" aria-label="Type your question" autocomplete="off">
+    <button class="chat-send" type="submit" aria-label="Send message">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4z"/><path d="M22 2 11 13"/></svg>
+    </button>
+  </form>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+/* ============================================================
+   Editable profile links.
+   Paste your real profile URLs between the quotes to activate
+   each link across the whole website. Leave blank to show a
+   polite "link coming soon" message instead.
+   For WhatsApp, use your number in international format,
+   digits only, for example "2348012345678".
+   ============================================================ */
+var PROFILE = {
+  email: "goodnessaugustine647@gmail.com",
+  upwork: "https://www.upwork.com/freelancers/~01aa99f28db3aed91c",
+  fiverr: "",
+  linkedin: "https://www.linkedin.com/in/goodness-augustine-b7204b455",
+  whatsapp: "2348039097053"
+};
+
+var ICONS = {
+  doc: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg>',
+  video: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="4"/><path d="m10 9.5 5 2.5-5 2.5z"/></svg>',
+  chip: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg>',
+  cloud: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a5 5 0 1 1 .9-9.9A6 6 0 0 1 19.5 10 4 4 0 0 1 18 18z"/></svg>',
+  book: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>',
+  chart: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M6 21V10M11 21V4M16 21v-9M21 21V7"/></svg>',
+  search: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>',
+  plan: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"/><path d="m3.5 6 1 1 2-2M3.5 12l1 1 2-2M3.5 18l1 1 2-2"/></svg>',
+  pen: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.8 2.8 0 1 1 4 4L8 20l-5 1 1-5z"/></svg>',
+  edit: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>',
+  send: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4z"/><path d="M22 2 11 13"/></svg>',
+  chat: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>',
+  shield: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3.5 8-7 10-3.5-2-7-5-7-10V6z"/><path d="m9 12 2 2 4-4"/></svg>',
+  target: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg>',
+  clock: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>',
+  mail: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>',
+  check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>',
+  arrow: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>',
+  back: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>',
+  play: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg>',
+  upload: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4m0 0L7.5 8.5M12 4l4.5 4.5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>',
+  download: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4.5-4.5M12 15 7.5 10.5M4 19h16"/></svg>',
+  spark: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 4.6L18.5 9l-4.6 1.9L12 15.5l-1.9-4.6L5.5 9l4.6-1.4z"/><path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg>'
+};
+
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");}
+
+var PROJECTS = [
+  {slug:"agentic-ai-explained",title:"Agentic AI Explained: How AI Agents Automate Enterprise Workflows",category:"Artificial Intelligence",format:"B2B Technology YouTube Explainer",group:"ai",cover:"cover-1",glyph:"AI",icon:"chip",featured:true,service:"AI Content Writing",file:"assets/asset-008.pdf",fileLabel:"Read the full PDF sample",
+   desc:"A clear B2B explainer that shows business and technology leaders how AI agents plan tasks, use tools and automate enterprise workflows.",
+   approach:"The script defines agentic AI in practical terms before moving into workflow examples. It keeps the language authoritative and conversational, so decision makers can understand both the opportunity and the controls required.",
+   scope:["A practical definition of AI agents for business leaders","How agents plan, act, check results and escalate problems","Enterprise workflow examples across operations and support","Governance, accuracy and human oversight considerations","A realistic view of where automation creates value"]},
+  {slug:"how-costco-makes-billions",title:"How Costco Makes Billions While Keeping Its Prices So Low",category:"Business and Economics",format:"YouTube Business Documentary",group:"business",cover:"cover-4",glyph:"$",icon:"chart",featured:true,service:"Business and Technology Storytelling",file:"assets/asset-009.pdf",fileLabel:"Read the full PDF sample",
+   desc:"A research driven business documentary examining Costco pricing, membership revenue, the Kirkland brand and warehouse efficiency.",
+   approach:"The script treats a familiar store as a business puzzle: low prices, loyal members and billions in revenue. Research is woven into the narrative so the economics stay gripping rather than dry.",
+   scope:["A hook built around the low price and high profit paradox","Limited range and bulk buying as a pricing strategy","Kirkland Signature and the power of a trusted own brand","Membership fees as a central revenue engine","Warehouse efficiency, financial logic and the final business lesson"]},
+  {slug:"5-ai-tools",title:"5 AI Tools That Can Save You Hours Every Week",category:"AI and Technology",format:"YouTube Educational Script",group:"ai",cover:"cover-2",glyph:"5",icon:"chip",featured:true,service:"YouTube Scriptwriting",file:"assets/asset-010.pdf",fileLabel:"Read the full PDF sample",
+   desc:"An engaging educational script introducing practical AI tools for professionals, freelancers, entrepreneurs and content creators.",
+   approach:"Each tool is introduced through the everyday problem it solves rather than a list of features. Visual cues and realistic use cases help viewers imagine using the tools in their own working week.",
+   scope:["A hook built around hours lost to repetitive tasks","Five practical AI tools framed by the job each one does","Use cases for professionals, freelancers and creators","Clear transitions that keep momentum between tools","A closing summary viewers can act on the same day"]},
+  {slug:"christmas-truce-1914",title:"The Christmas Truce of 1914: When Enemy Soldiers Refused to Fight",category:"History Documentary",format:"Long Form YouTube Storytelling",group:"documentary",cover:"cover-3",glyph:"1914",icon:"book",featured:true,service:"YouTube Scriptwriting",file:"assets/asset-011.pdf",fileLabel:"Read the sample collection PDF",
+   desc:"A cinematic history documentary script about the Christmas Truce, the soldiers who left their trenches and why the moment was never repeated at the same scale.",
+   approach:"The story moves from a powerful opening image into context, rising curiosity, the meeting between enemies, the disputed football story, official resistance and an emotional final payoff.",
+   scope:["An opening hook centred on enemies becoming human again","Clear context on the First World War by Christmas 1914","Lights, songs and the first cautious steps from the trenches","Evidence and uncertainty around the famous football match","Why commanders worked to prevent another truce"]},
+  {slug:"home-that-does-everything",title:"The Home That Does Everything: Why Our Living Spaces Are Changing",category:"Home, Design and Contemporary Living",format:"Magazine Feature Article",group:"writing",cover:"cover-5",glyph:"Home",icon:"doc",featured:true,service:"Blog and Article Writing",file:"assets/asset-012.pdf",fileLabel:"Read the full PDF sample",
+   desc:"A magazine feature exploring flexible rooms, connected technology, smaller homes and the changing meaning of comfort and privacy.",
+   approach:"The article uses observation and analysis rather than product hype. It connects design choices to work, family life, technology and the pressure on space in modern homes.",
+   scope:["How one room now serves work, rest, exercise and entertainment","Smart home technology as part of everyday living","Flexible furniture and design for smaller spaces","Privacy, comfort and control in connected homes","What changing homes reveal about changing lives"]},
+  {slug:"i-built-an-ai-assistant",title:"I Built an AI Assistant That Can Actually Do Things: Here Is How",category:"Artificial Intelligence",format:"YouTube Explainer Script",group:"ai",cover:"cover-2",glyph:"Do",icon:"chip",service:"AI Content Writing",file:"assets/asset-013.pdf",fileLabel:"Read the sample collection PDF",
+   desc:"A practical AI script explaining the difference between assistants that only answer questions and agents that complete useful tasks.",
+   approach:"The script uses a builder narrative, a real job for the assistant and a simple three part model. It also addresses mistakes and limits, which keeps the demonstration honest.",
+   scope:["Answering questions compared with completing tasks","Giving an assistant a real and measurable job","The model, tools and instructions behind an agent","What happens when an assistant makes a mistake","How a beginner can build a first useful assistant"]},
+  {slug:"7-ai-tools",title:"7 AI Tools That Can Save You Hours Every Week",category:"AI Tools and Productivity",format:"YouTube Educational Script",group:"ai",cover:"cover-1",glyph:"7",icon:"spark",service:"YouTube Scriptwriting",file:"assets/asset-013.pdf",fileLabel:"Read the sample collection PDF",
+   desc:"A fast moving guide to seven AI tools for writing, meetings, research, design, video and everyday professional work.",
+   approach:"The script is written for voiceover with visual directions. Every tool is tied to a recognisable task, a clear benefit and a reason to keep watching for the next recommendation.",
+   scope:["A relatable opening about tabs, email and unfinished tasks","Seven tools organised by practical job","Specific examples instead of feature lists","Pacing designed for a six to eight minute video","A comment question that invites viewer participation"]},
+  {slug:"how-nvidia-makes-money",title:"How NVIDIA Makes Money: The Business Behind the AI Boom",category:"Business, Technology and Finance",format:"YouTube Business Explainer",group:"business",cover:"cover-4",glyph:"NV",icon:"chart",service:"Business and Technology Storytelling",file:"assets/asset-014.pdf",fileLabel:"Read the sample collection PDF",
+   desc:"A business and technology script explaining NVIDIA data centres, gaming, professional visualisation, automotive revenue and ecosystem strength.",
+   approach:"The script explains the company as more than a chip maker. It follows the revenue engines, the customer lock in created by the ecosystem and the risks behind rapid growth.",
+   scope:["Why NVIDIA is more than a graphics chip company","AI data centres as the largest revenue engine","Software and ecosystem advantages","Gaming, visualisation and automotive income","Risks, competition and lessons for entrepreneurs"]},
+  {slug:"stop-chasing-payments",title:"Stop Chasing Payments: How to Create and Send Invoices Faster",category:"SaaS and Small Business",format:"Talking Head and Screen Recording Script",group:"business",cover:"cover-5",glyph:"Pay",icon:"cloud",service:"SaaS Content Writing",file:"assets/asset-015.pdf",fileLabel:"Read the full PDF sample",
+   desc:"A friendly SaaS demonstration script showing small business owners how faster invoicing can reduce late payments and admin time.",
+   approach:"The script opens with the frustration of chasing payment, then moves into a clear screen led walkthrough. Benefits stay practical and the demonstration product is clearly identified as fictional.",
+   scope:["A pain point hook for freelancers and service providers","Step by step invoice creation and sending","Payment reminders and clearer client communication","Time saved through simple automation","A confident call to action for small business owners"]},
+  {slug:"software-tutorial-ai-blog-post",title:"Software Tutorial: How to Create a Blog Post With an AI Writing Tool",category:"Software Tutorial",format:"Screen Recorded Walkthrough Script",group:"writing",cover:"cover-2",glyph:"Blog",icon:"doc",service:"Technical Writing",file:"assets/asset-016.pdf",fileLabel:"Read the full PDF sample",
+   desc:"A beginner friendly tutorial script that guides creators and marketers through planning, drafting and improving a blog post with an AI writing tool.",
+   approach:"Instructions are short, sequential and written for natural voiceover. The script keeps attention on the viewer task and avoids assuming technical knowledge.",
+   scope:["A clear promise for beginners and small business owners","Preparing the topic, audience and outline","Using the AI tool to create a first draft","Editing for accuracy, voice and usefulness","Publishing checks before the post goes live"]},
+  {slug:"why-you-are-busy",title:"Why You Are Busy All Day but Still Get Nothing Done",category:"Productivity and Business",format:"YouTube Educational Script",group:"productivity",cover:"cover-3",glyph:"24",icon:"clock",service:"YouTube Scriptwriting",file:"assets/asset-017.pdf",fileLabel:"Read the sample collection PDF",
+   desc:"A relatable script about the busyness trap, weak priorities, task switching and a simple system for taking back the working day.",
+   approach:"The script names five problems viewers recognise, then turns the insight into a practical system. The tone is direct without blaming the viewer.",
+   scope:["Why busyness can feel like progress","Starting the day without a clear priority","The hidden cost of constant task switching","Giving the best energy to the wrong work","A simple daily system and reset routine"]},
+  {slug:"you-are-not-lazy",title:"You Are Not Lazy: Your Daily Habits Are Working Against You",category:"Productivity and Self Improvement",format:"YouTube Educational Script",group:"productivity",cover:"cover-5",glyph:"Go",icon:"target",service:"YouTube Scriptwriting",file:"assets/asset-011.pdf",fileLabel:"Read the sample collection PDF",
+   desc:"An encouraging educational script about attention, environment, motivation and routines that support steady personal progress.",
+   approach:"The opening relieves the viewer of guilt, then examines ordinary habits honestly. The path forward is built from small changes that feel achievable.",
+   scope:["Why the problem is not simply laziness","Interrupted attention and false progress","Environment and behaviour","Waiting to feel motivated","Building a routine that can be maintained"]},
+  {slug:"why-you-feel-busy",title:"Why You Feel Busy All Day but Get Nothing Done",category:"Productivity and Personal Development",format:"Long Form YouTube Educational Script",group:"productivity",cover:"cover-1",glyph:"Focus",icon:"clock",service:"YouTube Scriptwriting",file:"assets/asset-018.pdf",fileLabel:"Read the sample collection PDF",
+   desc:"A talking head and voiceover script about fragmented attention, priority mistakes and a simple system for meaningful progress.",
+   approach:"Scenes combine a relatable desk setup, direct explanation and supporting B roll. The core message stays clear: being busy is not the same as making progress.",
+   scope:["The busyness trap in the opening scene","Why activity feels productive","Fragmented attention and unfinished work","The priority mistake","A challenge viewers can try tomorrow"]},
+  {slug:"not-making-enough-sales",title:"You Are Not Making Enough Sales Because You Are Selling the Wrong Way",category:"Business and Sales Education",format:"Talking Head Business Script",group:"business",cover:"cover-4",glyph:"Sales",icon:"chart",service:"Business and Technology Storytelling",file:"assets/asset-013.pdf",fileLabel:"Read the sample collection PDF",
+   desc:"A confident business script about customer understanding, clear offers, trust, follow up and the sales mistakes that quietly cost revenue.",
+   approach:"The script speaks directly to entrepreneurs and service providers. Each lesson connects a common sales habit to a clearer and more trustworthy alternative.",
+   scope:["Why more marketing does not fix a weak offer","Understanding the customer before pitching","Clear scope, value and next steps","Honest communication that builds trust","Follow up that helps suitable buyers decide"]},
+  {slug:"project-management-certifications",title:"Best Online Project Management Certifications: Which One Is Worth Your Money?",category:"Career Development and Education",format:"YouTube Comparison Script",group:"writing",cover:"cover-2",glyph:"PM",icon:"plan",service:"Blog and Article Writing",file:"assets/asset-011.pdf",fileLabel:"Read the sample collection PDF",
+   desc:"A trustworthy comparison script covering Google Project Management, CAPM and PMP, with guidance on cost, difficulty and career fit.",
+   approach:"The script compares options by audience and goal rather than declaring one universal winner. It also includes editorial notes to verify current prices and requirements before publication.",
+   scope:["A hook about spending money on the wrong certificate","Google Project Management for beginners","CAPM for early career professionals","PMP for experienced project managers","Preparation advice and a clear final verdict"]},
+  {slug:"8-places-in-japan",title:"8 Places in Japan That Feel Like Another World",category:"Travel Documentary",format:"Faceless YouTube Travel Script",group:"documentary",cover:"cover-3",glyph:"Japan",icon:"search",service:"YouTube Scriptwriting",file:"assets/asset-019.pdf",fileLabel:"Read the full PDF sample",
+   desc:"A cinematic travel documentary script guiding viewers through eight unusual Japanese places with curiosity, atmosphere and practical context.",
+   approach:"Each location is introduced as a visual surprise, then grounded with history, geography and visitor context. The narration is written for natural voiceover and visual storytelling.",
+   scope:["A curiosity driven opening for travel lovers","Eight distinct places with clear transitions","Cinematic description without losing information","History and geography woven into each stop","A closing invitation to plan and explore"]},
+  {slug:"celebrities-straight-face",title:"Celebrities Who Could Not Keep a Straight Face: Funniest Unscripted Moments",category:"Celebrity Entertainment",format:"Comedy Compilation Script",group:"entertainment",cover:"cover-5",glyph:"Fun",icon:"video",service:"YouTube Scriptwriting",file:"assets/asset-020.pdf",fileLabel:"Read the full PDF sample",
+   desc:"A fast paced entertainment script built around celebrity reactions, comedic timing, clean transitions and audience retention.",
+   approach:"The writing supports buyer provided clips and voiceover. Short setups, reaction focused narration and varied pacing keep a long compilation moving.",
+   scope:["A lively hook for a twenty minute compilation","Short introductions that do not spoil the joke","Reaction focused storytelling","Clean transitions between clips","Pacing notes for editing and voiceover"]},
+  {slug:"charles-leclerc-response",title:"Charles Leclerc and the Four Word Response",category:"Formula 1 News",format:"Short Form Sports Script",group:"entertainment",cover:"cover-4",glyph:"F1",icon:"send",service:"Social Media and Short Form Scripts",file:"assets/asset-021.pdf",fileLabel:"Read the full PDF sample",
+   desc:"A concise sports news script using graphics, race footage and a memorable quotation to explain Ferrari team order tension.",
+   approach:"The script is timed in short sections and written around visuals. It gives viewers the context quickly, then lets the quotation carry the drama.",
+   scope:["A seven second opening hook","Team order context in plain language","Graphics for position and race movement","A memorable four word quotation","A compact ending suited to short form video"]},
+  {slug:"crime-and-body-cameras",title:"Crime and Body Cameras",category:"Investigative and Editorial Video",format:"Long Form YouTube Script Example",group:"documentary",cover:"cover-1",glyph:"Cam",icon:"shield",service:"YouTube Scriptwriting",file:"assets/asset-022.pdf",fileLabel:"Read the full PDF sample",
+   desc:"An editorial script example showing storyline, perspective, key points, clip flow and engagement methods for body camera footage.",
+   approach:"The sample is clearly presented as an editorial example rather than a true event. It shows how footage can be organised into a fair, tense and understandable narrative.",
+   scope:["A clear storyline and editorial perspective","Key points arranged for viewer understanding","Clip flow and scene transitions","Questions that sustain curiosity","Engagement methods that respect the subject"]},
+  {slug:"godzilla-x-kong-supernova",title:"Godzilla x Kong: Supernova, the Cosmic Threat That Could Destroy Earth",category:"Film and Entertainment",format:"YouTube Movie Breakdown Script",group:"entertainment",cover:"cover-2",glyph:"Kong",icon:"video",service:"YouTube Scriptwriting",file:"assets/asset-023.pdf",fileLabel:"Read the full PDF sample",
+   desc:"A cinematic movie breakdown script exploring the cosmic threat, franchise clues and what a new Monsterverse chapter could mean for Earth.",
+   approach:"The tone is suspenseful and investigative. Theory, evidence and speculation are separated so fans can enjoy the mystery without being misled.",
+   scope:["A dramatic opening around the cosmic threat","Franchise context for returning fans","Clues and possible story directions","Character and monster stakes","A final theory viewers can debate"]},
+  {slug:"why-maybach-stick-shifts",title:"Why Maybach Stopped Making Stick Shifts",category:"Automotive Storytelling",format:"Short Form Explainer Script",group:"entertainment",cover:"cover-3",glyph:"Auto",icon:"spark",service:"Social Media and Short Form Scripts",file:"assets/asset-024.pdf",fileLabel:"Read the full PDF sample",
+   desc:"A sharp automotive short that corrects the title premise and explains how luxury, history and driver expectations shaped Maybach transmissions.",
+   approach:"The opening answers the question with a surprise, then uses the original 1920s cars and the 2002 revival to explain why a clutch pedal never suited the modern brand.",
+   scope:["A direct correction in the first line","Historical context from early Maybach models","The 2002 luxury revival","Why comfort and status changed the gearbox","A memorable short form conclusion"]},
+  {slug:"the-voicemail",title:"The Voicemail",category:"Mystery and Psychological Drama",format:"Short Form Vertical Video Script",group:"entertainment",cover:"cover-5",glyph:"Voice",icon:"chat",service:"Social Media and Short Form Scripts",file:"assets/asset-018.pdf",fileLabel:"Read the sample collection PDF",
+   desc:"An original seventy five to ninety second mystery script with a hook, discovery, flashback, twist and final reveal for vertical video.",
+   approach:"Minimal dialogue, sound design and visual clues carry the tension. Creative notes show how the concept could become a serialised short form story.",
+   scope:["An immediate mystery in the first eight seconds","A message that changes the meaning of the past","Flashback and letter based discovery","A carefully timed emotional twist","A final reveal designed for comments and shares"]},
+  {slug:"investigative-news-script",title:"YouTube Investigative News Script: A Billionaire, Two Presidents and a Port Deal",category:"Investigative News",format:"YouTube News Script",group:"documentary",cover:"cover-4",glyph:"News",icon:"search",service:"YouTube Scriptwriting",file:"assets/asset-025.zip",fileLabel:"Download the Word sample",
+   desc:"An investigative news script opening with a court case, political campaigns, government contracts and the questions behind a major port deal.",
+   approach:"The introduction frames the allegation as a question rather than a conclusion. That balance creates curiosity while keeping the reporting tone responsible.",
+   scope:["A strong news hook with named stakes","Campaign support and later government contracts","A Paris court case as the narrative centre","Allegations separated from proven facts","Questions that guide the investigation"]}
+];
+
+/* One case study for every sample. Written from the sample itself,
+   with no invented clients, metrics or results. */
+var CASE_STUDIES = {
+  "agentic-ai-explained": {
+    challenge: "Business leaders keep hearing that AI agents will transform work, but most explanations stay abstract. This script had to make autonomous workflows concrete for decision makers without overselling what the technology can safely do.",
+    shows: ["Complex AI explained in language executives can act on", "Benefits balanced with governance and human oversight", "A structure that moves from definition to real workflows"]},
+  "how-costco-makes-billions": {
+    challenge: "Costco looks simple from the outside: large stores, bulk products and low prices. The writing challenge was to explain how that model can still produce billions in revenue without turning the script into a finance lecture. The audience of entrepreneurs, founders and curious viewers needed enough detail to trust the explanation, while the story kept moving for a nine to eleven minute video.",
+    steps: [
+      ["Start With a Paradox", "The hook asks how a company can keep prices low and still make billions. That single question gives every later section a reason to exist."],
+      ["Research the Business Model", "The script separates the model into limited range, bulk buying, Kirkland Signature, membership fees, warehouse efficiency and financial results."],
+      ["Explain Through Familiar Scenes", "Oversized carts, warehouse shelves and bulk products make abstract pricing strategy visual. Viewers understand the economics through a shopping trip they recognise."],
+      ["Reveal One Secret at a Time", "Each section answers part of the opening question and creates curiosity for the next. That structure supports retention without exaggerating the facts."],
+      ["End With a Transferable Lesson", "The close explains why competitors cannot simply copy the model and what other businesses can learn about value, trust and operational discipline."]],
+    shows: ["Research organised around one clear audience question", "Business and financial ideas explained in plain language", "Documentary pacing with visual cues for production", "A narrative that informs, entertains and leaves a useful lesson"]},
+  "5-ai-tools": {
+    challenge: "Viewers are flooded with AI tool lists that read like adverts. This script had to earn attention by starting from the hours people actually lose, then show each tool doing a recognisable job.",
+    shows: ["Problem first framing instead of feature lists", "Visual cues written into the narration", "A closing summary viewers can act on the same day"]},
+  "christmas-truce-1914": {
+    challenge: "The Christmas Truce is a famous story that is easy to tell sentimentally and easy to get wrong, especially the disputed football match. The script had to stay cinematic while treating the evidence honestly.",
+    shows: ["Long form documentary pacing with an emotional payoff", "Uncertain history handled without misleading viewers", "Context, curiosity and payoff in a clear story arc"]},
+  "home-that-does-everything": {
+    challenge: "Smart home writing usually becomes product hype. This magazine feature had to explore how living spaces are changing through observation, connecting design and technology to work, family life and privacy.",
+    shows: ["Feature writing with a point of view, not a product list", "Technology tied to everyday human experience", "Balanced treatment of comfort, control and privacy"]},
+  "i-built-an-ai-assistant": {
+    challenge: "Many viewers cannot tell an AI assistant that answers questions from an agent that completes tasks. The script had to show the difference through a build story, including what happens when the assistant makes a mistake.",
+    shows: ["A builder narrative that keeps a technical topic human", "Honest coverage of limits and failure", "A practical path a beginner could follow"]},
+  "7-ai-tools": {
+    challenge: "List videos lose viewers when every item feels the same. This script had to keep seven tools distinct, fast moving and useful for professionals, freelancers and creators at the same time.",
+    shows: ["Retention focused pacing for a six to eight minute video", "Tools grouped by the job they do", "A comment question that invites participation"]},
+  "how-nvidia-makes-money": {
+    challenge: "NVIDIA is often reduced to a chip company in the middle of an AI boom. The script had to explain its revenue engines and ecosystem strength, plus the risks, in language a business audience could follow.",
+    shows: ["Finance and technology explained together, clearly", "Growth story balanced with competition and risk", "Lessons drawn out for entrepreneurs and founders"]},
+  "stop-chasing-payments": {
+    challenge: "SaaS demonstrations often become feature tours that small business owners switch off. This script had to start from the pain of chasing late payments and keep every step on screen practical, with the demonstration product clearly identified as fictional.",
+    shows: ["A pain point hook for freelancers and service providers", "Screen led walkthrough writing for talking head video", "Benefits stated in time and stress saved, not jargon"]},
+  "software-tutorial-ai-blog-post": {
+    challenge: "Beginners abandon tutorials when steps assume knowledge or drift from what is on screen. This script had to guide creators and marketers through a full blog post workflow in short, sequential instructions.",
+    shows: ["Step by step technical writing for non technical readers", "Voiceover timed to a screen recording", "Editing and publishing checks, not just generation"]},
+  "why-you-are-busy": {
+    challenge: "Productivity content often shames the viewer. This script had to name the busyness trap directly, explain why activity feels like progress, and still leave viewers with a system they believe they can use.",
+    shows: ["Relatable diagnosis before advice", "Direct tone that respects the viewer", "Insight converted into a daily routine"]},
+  "you-are-not-lazy": {
+    challenge: "Self improvement scripts can sound like blame dressed as motivation. This one had to relieve guilt first, then examine attention, environment and routines honestly enough to be useful.",
+    shows: ["Empathetic reframing of a sensitive topic", "Habit science explained in everyday terms", "Small changes that feel achievable"]},
+  "why-you-feel-busy": {
+    challenge: "A long form productivity script must hold one clear idea without repeating itself. This script uses scenes, direct explanation and supporting visuals to keep returning to a single message: busy is not the same as progress.",
+    shows: ["Scene led opening for talking head and voiceover", "Visual directions that support the argument", "A next day challenge as the closing payoff"]},
+  "not-making-enough-sales": {
+    challenge: "The title makes a blunt promise, so the script had to deliver hard truths about offers, trust and follow up without alienating the entrepreneurs it speaks to.",
+    shows: ["Confident business education with a clear point of view", "Sales advice grounded in customer understanding", "Each lesson paired with a trustworthy alternative"]},
+  "project-management-certifications": {
+    challenge: "Certification comparisons go stale quickly and rarely have one winner. This script had to compare Google Project Management, CAPM and PMP by audience and goal, with editorial notes to verify current prices and requirements before publication.",
+    shows: ["Comparison writing organised by reader fit", "Cost, difficulty and career value weighed openly", "Accuracy checks built into the script itself"]},
+  "8-places-in-japan": {
+    challenge: "Travel list scripts can feel like a slideshow of pretty places. This faceless documentary script had to give eight unusual locations atmosphere and story, while still grounding each stop in history, geography and visitor context.",
+    shows: ["Cinematic narration written for voiceover", "Curiosity and information balanced in every segment", "Transitions that keep a list feeling like a journey"]},
+  "celebrities-straight-face": {
+    challenge: "In a comedy compilation, narration can easily spoil the joke or fight the clips. This script had to support buyer provided footage with short setups, reaction focused storytelling and pacing that sustains a twenty minute video.",
+    shows: ["Comedic timing written around real reactions", "Clean transitions between very different clips", "Retention pacing for long form entertainment"]},
+  "charles-leclerc-response": {
+    challenge: "A short form sports script has seconds to explain Ferrari team order tension to viewers who may not follow Formula 1. The writing had to deliver context fast, then let a memorable four word quotation carry the drama.",
+    shows: ["Timed sections built for short form video", "Graphics and footage planned into the script", "Context compressed without losing the story"]},
+  "crime-and-body-cameras": {
+    challenge: "Body camera footage is sensitive material, and this sample is an editorial example rather than a true event. The writing had to show how such footage can be organised into a fair, tense and understandable narrative.",
+    shows: ["Editorial structure for footage led storytelling", "Curiosity sustained without sensationalism", "Engagement methods that respect the subject"]},
+  "godzilla-x-kong-supernova": {
+    challenge: "Movie breakdown scripts can present fan theory as fact. This script had to stay suspenseful and investigative while clearly separating franchise clues, evidence and speculation.",
+    shows: ["Suspenseful tone for entertainment audiences", "Theory and evidence kept clearly apart", "A final question viewers can debate"]},
+  "why-maybach-stick-shifts": {
+    challenge: "The title asks a question with a false premise, because modern Maybach never built its identity on manual gearboxes. The script had to correct that in the first line, then explain the luxury logic behind it, all inside a short form runtime.",
+    shows: ["A correction hook that creates instant curiosity", "Automotive history compressed into seconds", "Brand and driver expectations explained clearly"]},
+  "the-voicemail": {
+    challenge: "A complete mystery arc, with hook, discovery, flashback, twist and reveal, had to fit inside seventy five to ninety seconds of vertical video with minimal dialogue.",
+    shows: ["A hook that lands in the first eight seconds", "Sound design and visual clues carrying tension", "A reveal designed for comments and shares"]},
+  "investigative-news-script": {
+    challenge: "Investigative writing must create curiosity without presenting allegations as proven facts. This script opens with a court case, political campaigns, government contracts and a port deal, and had to frame every claim responsibly.",
+    shows: ["A strong news hook with named stakes", "Allegations separated from established facts", "Questions that guide the investigation forward"]}
+};
+
+
+var SAMPLE_FILES = [
+  ["5 AI Tools That Can Save You Hours Every Week","YouTube educational script","PDF, 5 pages","assets/asset-010.pdf"],
+  ["AI and NVIDIA Script Collection","AI tools and business technology scripts","PDF, 14 pages","assets/asset-014.pdf"],
+  ["AI, Business and Sales Script Collection","AI assistants, tools, NVIDIA and sales education","PDF, 44 pages","assets/asset-013.pdf"],
+  ["Short Form and Productivity Script Collection","The Voicemail and a productivity script","PDF, 13 pages","assets/asset-018.pdf"],
+  ["Software Tutorial: Create a Blog Post With an AI Writing Tool","Screen recorded tutorial script","PDF, 7 pages","assets/asset-016.pdf"],
+  ["Agentic AI Explained","B2B technology YouTube explainer","PDF, 6 pages","assets/asset-008.pdf"],
+  ["Why You Are Busy All Day but Still Get Nothing Done","Productivity script with the Costco documentary","PDF, 15 pages","assets/asset-017.pdf"],
+  ["How Costco Makes Billions While Keeping Its Prices So Low","Business documentary script","PDF, 8 pages","assets/asset-009.pdf"],
+  ["Stop Chasing Payments","SaaS invoicing demonstration script","PDF, 4 pages","assets/asset-015.pdf"],
+  ["The Christmas Truce of 1914 Collection","History, career education and productivity scripts","PDF, 22 pages","assets/asset-011.pdf"],
+  ["The Home That Does Everything","Magazine feature article","PDF, 5 pages","assets/asset-012.pdf"],
+  ["8 Places in Japan That Feel Like Another World","Faceless travel documentary script","PDF, 9 pages","assets/asset-019.pdf"],
+  ["Celebrities Who Could Not Keep a Straight Face","Entertainment compilation script","PDF, 8 pages","assets/asset-020.pdf"],
+  ["Charles Leclerc and the Four Word Response","Short form Formula 1 script","PDF, 2 pages","assets/asset-021.pdf"],
+  ["Crime and Body Cameras","Long form editorial script example","PDF, 4 pages","assets/asset-022.pdf"],
+  ["Godzilla x Kong: Supernova","Movie breakdown script","PDF, 3 pages","assets/asset-023.pdf"],
+  ["Why Maybach Stopped Making Stick Shifts","Automotive short form script","PDF, 1 page","assets/asset-024.pdf"],
+  ["YouTube Investigative News Script","Investigative news writing sample","Word document","assets/asset-025.zip"]
+];
+
+
+var SERVICES = [
+  {
+    slug: "technical-writing", name: "Technical Writing", icon: "doc",
+    card: "Clear articles, guides and documentation that help your users understand your product and succeed with it.",
+    benefits: ["Documentation users actually read","Fewer support questions","A consistent, professional voice"],
+    headline: "Technical Writing That Makes Your Product Easy to Understand",
+    intro: "Great documentation does more than describe features. It helps users solve problems, build confidence and get value from your product faster. I write technical content that is accurate, well structured and genuinely easy to follow, whether your reader is a new user or an experienced engineer.",
+    problems: [
+      ["Users cannot find answers","When help content is confusing or incomplete, users give up or flood your support team with questions that good documentation would prevent."],
+      ["Your product sounds more complex than it is","Technical language written for insiders can make a simple product feel intimidating to the people you want to reach."],
+      ["Content is inconsistent","Guides written by different people in different styles make your brand look careless and make information harder to trust."],
+      ["New features launch without support content","Every release needs clear explanations. Without them, adoption slows and users miss the value you worked hard to build."]
+    ],
+    deliverables: ["Technical articles and explainers","SaaS and software documentation","Product tutorials and how to guides","User guides and onboarding content","Feature documentation and release notes","AI and technology explainers"],
+    approach: [
+      ["Learn the product","I study your product, your users and the tasks they need to complete, so the writing solves real problems."],
+      ["Structure for scanning","Headings, steps and examples are organised so readers can find answers quickly and follow them with confidence."],
+      ["Write in plain language","Complex ideas are explained in clear words, with technical terms defined where your audience needs them."],
+      ["Review for accuracy","Every draft is checked for correctness, consistency and readability before delivery."]
+    ],
+    samples: ["agentic-ai-explained","software-tutorial-ai-blog-post"],
+    faqs: [
+      ["What do you need from me to start?","Access to your product or a walkthrough, any existing documentation, and a short note on who the content is for. From there, I handle the research and structure."],
+      ["Can you match our existing style?","Yes. If you have a style guide or examples you like, I will follow them. If not, I will keep a consistent tone across everything I write for you."],
+      ["Do you write for technical and non technical readers?","Both. I adjust depth and language to your audience, from first time users to developers and administrators."]
+    ]
+  },
+  {
+    slug: "youtube-scriptwriting", name: "YouTube Scriptwriting", icon: "video",
+    card: "Scripts with strong hooks, clear structure and stories that hold attention from the first line to the last.",
+    benefits: ["Hooks that earn the click and the watch","Structure built for retention","Research you can trust on camera"],
+    headline: "YouTube Scripts That Keep Viewers Watching to the End",
+    intro: "A good video idea still needs a script that holds attention. I write YouTube scripts with a strong opening hook, a clear narrative structure and research that stands up to scrutiny, so your viewers stay engaged and your channel builds trust with every upload.",
+    problems: [
+      ["Viewers click away in the first minute","A slow or unclear opening loses the audience before your best material even starts."],
+      ["The video feels like a list, not a story","Facts without narrative flow are easy to forget and hard to finish watching."],
+      ["Research takes longer than filming","Hours spent verifying claims and finding angles can stall a consistent upload schedule."],
+      ["Your voice sounds generic","Scripts that could belong to any channel do nothing to build a loyal audience around yours."]
+    ],
+    deliverables: ["AI and technology scripts","Educational YouTube scripts","Faceless channel scripts","Business documentary scripts","Technology video essays","Storytelling scripts for creators and brands"],
+    approach: [
+      ["Find the angle","I research the topic and shape it around a question or tension your audience genuinely cares about."],
+      ["Build the hook","The opening promises value clearly and creates curiosity that the rest of the script pays off."],
+      ["Structure for retention","Each section leads naturally to the next, with pacing and transitions that keep momentum."],
+      ["Polish for delivery","Lines are written to be spoken, so they sound natural on camera or in voiceover."]
+    ],
+    samples: ["5-ai-tools","how-costco-makes-billions"],
+    faqs: [
+      ["Do you write for faceless channels?","Yes. I write scripts designed for voiceover, with clear visual cues where they help your editor."],
+      ["Can you match my channel voice?","Yes. Share a few of your videos and I will write in a voice that sounds like you at your best."],
+      ["Do you help with titles and hooks?","Each script includes a strong opening hook, and I am happy to suggest title directions that match the content honestly."]
+    ]
+  },
+  {
+    slug: "ai-content-writing", name: "AI Content Writing", icon: "chip",
+    card: "Accurate and accessible writing on generative AI, agentic systems and the tools reshaping how people work.",
+    benefits: ["Complex AI ideas made clear","Claims checked against sources","Content that builds authority"],
+    headline: "AI Content That Explains the Technology Without the Hype",
+    intro: "AI moves fast, and your audience is tired of hype. I write AI content that explains how the technology actually works, what it can and cannot do, and why it matters, in language that respects your readers and builds your authority in the space.",
+    problems: [
+      ["Your content repeats the same hype","Readers switch off when every article promises a revolution and explains nothing."],
+      ["Technical accuracy is hard to maintain","AI concepts are easy to oversimplify into claims that are simply wrong."],
+      ["Your audience has mixed knowledge levels","Beginners need clarity while experienced readers need depth. Most content serves neither well."],
+      ["New tools appear every week","Keeping content current and useful takes research time most teams do not have."]
+    ],
+    deliverables: ["Generative AI articles","Agentic AI explainers","AI tool reviews and comparisons","AI industry analysis","AI educational content","AI product and feature explainers"],
+    approach: [
+      ["Research from primary sources","I check claims against documentation, papers and credible reporting before writing a word."],
+      ["Explain the mechanism","Readers learn how something works, not only what it is called."],
+      ["Ground it in use cases","Every concept is connected to practical examples your audience recognises."],
+      ["Keep the tone honest","Benefits and limits are both covered, which is what makes content trustworthy."]
+    ],
+    samples: ["5-ai-tools","i-built-an-ai-assistant"],
+    faqs: [
+      ["Which AI topics do you cover?","Generative AI, AI assistants and agents, AI tools for work, and the business impact of AI. If a topic is new, I research it properly before writing."],
+      ["Can you review AI tools fairly?","Yes. Reviews focus on what a tool does well, where it falls short and who it suits, based on documented features and realistic use cases."],
+      ["Do you write for beginners or experts?","Either. Tell me who reads your content and I will pitch the depth and language to them."]
+    ]
+  },
+  {
+    slug: "saas-content-writing", name: "SaaS Content Writing", icon: "cloud",
+    card: "Blog articles, product explainers and tutorials that help buyers understand your software and choose it.",
+    benefits: ["Features translated into benefits","Content that supports sales","Tutorials that drive adoption"],
+    headline: "SaaS Content That Turns Features Into Reasons to Buy",
+    intro: "Software buyers do not fall in love with feature lists. They respond to clear explanations of the problems you solve and the outcomes you deliver. I write SaaS content that connects your product to your customer, from first blog visit to confident daily use.",
+    problems: [
+      ["Your blog attracts traffic but not buyers","Generic articles may rank, yet they do not move readers closer to a trial or a demo."],
+      ["Features are explained without benefits","Users cannot see why a capability matters to their work, so they ignore it."],
+      ["Onboarding content is thin","New users who cannot reach value quickly churn before your product proves itself."],
+      ["Your voice blends in with competitors","When every SaaS brand sounds the same, price becomes the only difference."]
+    ],
+    deliverables: ["SaaS blog articles","Software product explainers","SaaS tutorials and walkthroughs","Feature documentation","B2B technology content","Comparison and use case pages"],
+    approach: [
+      ["Start with the customer problem","Each piece begins from a pain point your buyers already feel."],
+      ["Connect features to outcomes","Capabilities are explained through the results they create for the user."],
+      ["Write for search and for people","Structure and language serve readers first while staying discoverable."],
+      ["End with a clear next step","Content guides readers toward a trial, a demo or deeper learning."]
+    ],
+    samples: ["stop-chasing-payments","software-tutorial-ai-blog-post"],
+    faqs: [
+      ["Do you need access to our product?","Access helps me write accurately. A demo account or a recorded walkthrough is usually enough."],
+      ["Can you write both marketing and help content?","Yes. I write blog and product content as well as tutorials and documentation, with a consistent voice across both."],
+      ["How do you handle competitor comparisons?","Honestly and specifically. Comparisons focus on real differences that matter to your buyers, without exaggerated claims."]
+    ]
+  },
+  {
+    slug: "technology-content-writing", name: "Technology Content Writing", icon: "book",
+    card: "Articles and explainers that make technology trends, tools and ideas clear to the people who use them.",
+    benefits: ["Trends explained with context","Readable for non specialists","Structured for search and answers"],
+    headline: "Technology Content That Readers Understand and Remember",
+    intro: "Technology changes quickly, but your readers still need clarity. I write technology articles and explainers that give trends proper context, define the terms that matter and show readers what a development means for their work and decisions.",
+    problems: [
+      ["Your articles assume too much knowledge","Jargon heavy writing quietly excludes the very readers you want to educate and convert."],
+      ["Trends are covered without context","Reporting what launched is easy. Explaining why it matters is what builds an audience."],
+      ["Content is hard to find in search","Poor structure and unclear headings make good writing invisible to search engines and answer tools."],
+      ["Publishing is inconsistent","Irregular content makes it hard to build authority in a competitive technology niche."]
+    ],
+    deliverables: ["Technology articles and explainers","Trend and industry analysis","Tool and platform guides","Search focused technology articles","Structured FAQs and reference content","Educational technology content"],
+    approach: [
+      ["Research the landscape","I map what is known, what is claimed and what your readers actually need to decide."],
+      ["Define before you dazzle","Key terms are explained early so the rest of the article is easy to follow."],
+      ["Structure for clarity","Headings, summaries and FAQs help readers and search tools find answers fast."],
+      ["Close with meaning","Every piece ends by connecting the technology back to the reader."]
+    ],
+    samples: ["agentic-ai-explained","5-ai-tools"],
+    faqs: [
+      ["Which technology topics do you write about?","AI, SaaS, software tools, digital productivity and the business of technology. I research unfamiliar topics thoroughly before writing."],
+      ["Is your content search friendly?","Yes. I use clear headings, direct answers and structured FAQs so content performs well in search and answer engines."],
+      ["Can you write a series on one theme?","Yes. A planned series is often the best way to build authority on a topic over time."]
+    ]
+  },
+  {
+    slug: "business-technology-storytelling", name: "Business and Technology Storytelling", icon: "chart",
+    card: "Case studies, company stories and documentaries that show how businesses win, in narrative form.",
+    benefits: ["Research shaped into narrative","Stories people share","Credibility without exaggeration"],
+    headline: "Business Stories That Show How Companies Really Win",
+    intro: "Behind every successful company is a story of choices, trade offs and timing. I research and write business and technology stories that bring those decisions to life, from documentary scripts to case studies your audience will read to the end.",
+    problems: [
+      ["Your company story sounds like a brochure","Polished claims without narrative detail fail to convince thoughtful buyers and partners."],
+      ["Case studies read like spec sheets","Results without the journey behind them are forgettable and rarely shared."],
+      ["Research is scattered and slow","Pulling a coherent story from reports, interviews and data takes focused time."],
+      ["Your content lacks a human angle","Audiences remember people and decisions, not feature announcements."]
+    ],
+    deliverables: ["Business case studies","Technology industry stories","Startup explainers","Business documentary scripts","Company and product storytelling","Founder and leadership narratives"],
+    approach: [
+      ["Research the record","I gather the facts, figures and turning points that make the story true and interesting."],
+      ["Find the central tension","Every strong story has a question at its heart. I build the narrative around it."],
+      ["Write scenes, not summaries","Key moments are shown in detail so readers feel the stakes."],
+      ["Land the lesson","The close connects the story to insights your audience can use."]
+    ],
+    samples: ["how-costco-makes-billions","how-nvidia-makes-money"],
+    faqs: [
+      ["Do you write documentary scripts?","Yes. Business documentaries are one of my core formats, written for narration with clear structure and pacing."],
+      ["Can you write our company story?","Yes. Share your background, milestones and goals, and I will shape them into a narrative that sounds human and credible."],
+      ["How do you handle facts and figures?","Carefully. Claims are checked against sources, and I never invent results, clients or endorsements."]
+    ]
+  }
+];
+
+/* Additional writing services */
+function addWritingService(s){ SERVICES.push(s); }
+addWritingService({
+  slug:"book-trailer-scripts",name:"Book Trailer Scripts",icon:"book",
+  card:"Cinematic trailer scripts that introduce your book, build curiosity and move readers toward the buy button without spoiling the story.",
+  benefits:["A hook built from your strongest story promise","Narration, visuals and music cues for production","Versions for YouTube, Reels, TikTok and ads"],
+  headline:"Book Trailer Scripts That Make Readers Need the Next Page",
+  intro:"A book trailer has only seconds to create curiosity. I write trailer scripts that capture your genre, voice and central tension, then guide viewers toward your book with a clear and memorable call to action.",
+  problems:[["The trailer explains too much","A summary can remove the mystery that makes a reader want the book."],["The opening does not create tension","Viewers decide quickly. A slow introduction loses them before the story promise appears."],["The tone does not match the book","A thriller, romance, memoir and business book each need a different rhythm and emotional promise."],["Production notes are missing","Editors need visual, sound and timing guidance, not narration alone."]],
+  deliverables:["Book trailer narration scripts","Visual and B roll direction","Music and sound design notes","On screen text and title cards","Short cutdown scripts for social media","Launch and preorder trailer versions"],
+  approach:[["Read for the promise","I identify the central question, transformation or emotional reward your book offers."],["Choose the trailer angle","We select the scene, conflict, reader problem or author story that will carry the trailer."],["Write for picture and sound","Lines are timed with visuals, pauses, music and text so the editor can build the trailer confidently."],["End with one clear action","The close directs viewers to preorder, buy, join a list or visit your author page."]],
+  samples:["the-voicemail","godzilla-x-kong-supernova"],
+  faqs:[["What do you need from me?","Your book summary, genre, target reader, publication date, cover and a sample chapter or full manuscript if available."],["Can you write trailers for nonfiction?","Yes. Business, memoir, self development and educational books can use a problem, transformation and credibility structure."],["Can one script work on several platforms?","Yes. I can write a main trailer plus shorter versions for vertical video and paid promotion."]]
+});
+addWritingService({
+  slug:"website-landing-page-copywriting",name:"Website and Landing Page Copywriting",icon:"pen",
+  card:"Clear homepage, service page and landing page copy that explains your value and guides visitors toward enquiry, booking or purchase.",
+  benefits:["Headlines that state the customer benefit","Service pages that answer real objections","Calls to action that feel clear, not pushy"],
+  headline:"Website Copy That Explains Your Value and Earns the Enquiry",
+  intro:"Visitors should understand what you do, who you help and why they should trust you within seconds. I write website and landing page copy that is clear, persuasive and structured around the decisions your customers need to make.",
+  problems:[["Visitors cannot tell what you offer","Vague headlines force people to work too hard, so they leave."],["Your services sound like everyone else","Generic claims do not show your method, experience or point of view."],["Pages do not answer objections","Price, process, timing and trust questions need clear answers before a visitor enquires."],["Calls to action are weak","Readers need one obvious next step on every important page."]],
+  deliverables:["Homepage copy","Service and landing pages","About page copy","Sales and offer pages","Frequently asked questions","Calls to action and microcopy"],
+  approach:[["Clarify the offer","I define your audience, promise, proof and main action before writing."],["Structure the page","Headlines, sections and questions follow the order a buyer thinks."],["Write with specificity","Benefits are connected to real problems, outcomes and details."],["Edit for scanning","Short sections and clear subheadings help busy visitors find answers fast."]],
+  samples:["stop-chasing-payments","home-that-does-everything"],
+  faqs:[["Can you rewrite my current website?","Yes. I can improve existing pages while keeping accurate information and your brand voice."],["Do you write for real estate and service businesses?","Yes. I write service, area, property and lead generation pages that build trust and encourage qualified enquiries."],["Can you work with my designer?","Yes. Copy is delivered in a clear page structure that a designer or developer can build from."]]
+});
+addWritingService({
+  slug:"blog-article-writing",name:"Blog and Article Writing",icon:"doc",
+  card:"Researched blog posts, magazine features and educational articles that build authority and give readers useful answers.",
+  benefits:["Original angles, not rewritten filler","Clear structure for readers and search","A voice suited to your audience"],
+  headline:"Articles That Build Authority and Keep Readers Engaged",
+  intro:"Good articles do more than fill a blog. They answer real questions, show expertise and give readers a reason to trust your brand. I research and write articles with clear structure, useful detail and a natural human voice.",
+  problems:[["Your blog has no clear point of view","Generic posts rarely build authority or loyalty."],["Articles are difficult to finish","Long blocks, weak headings and repeated ideas lose readers."],["Research is shallow","Surface level content cannot compete with careful, specific writing."],["Publishing lacks consistency","A planned series builds more trust than occasional unrelated posts."]],
+  deliverables:["Blog posts and educational articles","Magazine features","Industry and trend articles","How to guides and tutorials","Comparison and review articles","Article series and content outlines"],
+  approach:[["Find the reader question","Each article starts with a specific problem, decision or curiosity."],["Research credible sources","Claims are checked and examples are chosen for relevance."],["Build a readable structure","Headings, summaries and transitions guide the reader."],["Finish with value","The close gives a takeaway, next step or thoughtful question."]],
+  samples:["home-that-does-everything","agentic-ai-explained"],
+  faqs:[["Which topics do you write about?","AI, SaaS, technology, business, productivity, real estate, home and lifestyle, history, travel and entertainment."],["Can you follow a brief and keywords?","Yes. I can write to your brief while keeping the article natural and useful."],["Do you suggest article ideas?","Yes. I can propose topics based on your audience, services and questions customers ask."]]
+});
+addWritingService({
+  slug:"email-newsletter-writing",name:"Email and Newsletter Writing",icon:"mail",
+  card:"Welcome emails, newsletters, launch sequences and follow up messages that sound personal and move readers to act.",
+  benefits:["Subject lines that earn attention honestly","Emails with one clear purpose","A consistent voice across the sequence"],
+  headline:"Emails People Open, Read and Reply To",
+  intro:"Email works when it feels useful and human. I write newsletters and sequences that share value, tell a clear story and guide subscribers toward a reply, booking, purchase or next step.",
+  problems:[["Subscribers ignore your emails","Weak subject lines and unclear value train readers to skip you."],["Every message tries to sell","Constant pressure damages trust and increases unsubscribes."],["Sequences feel disconnected","Welcome, nurture and launch emails should build one clear relationship."],["Your voice changes every week","Consistency helps readers recognise and trust your brand."]],
+  deliverables:["Welcome email sequences","Weekly or monthly newsletters","Product and book launch emails","Sales and follow up sequences","Re engagement emails","Subject lines and preview text"],
+  approach:[["Define the reader journey","Each email has a role in the wider relationship."],["Lead with value","Stories, insight and useful detail come before the offer."],["Write one clear action","Readers always know what to do next."],["Edit for the inbox","Short paragraphs and direct language suit mobile reading."]],
+  samples:["not-making-enough-sales","stop-chasing-payments"],
+  faqs:[["Can you write a full launch sequence?","Yes. I can plan and write the announcement, value, story, objection and closing emails."],["Do you write newsletters for creators?","Yes. I can turn your ideas, videos and research into a consistent newsletter voice."],["Can you improve existing emails?","Yes. I can tighten subject lines, structure, clarity and calls to action."]]
+});
+addWritingService({
+  slug:"social-media-short-form-scripts",name:"Social Media and Short Form Scripts",icon:"video",
+  card:"Hooks and scripts for YouTube Shorts, TikTok, Instagram Reels and LinkedIn video that earn attention quickly.",
+  benefits:["First line hooks built for retention","Scripts timed for short attention spans","Captions and on screen text included"],
+  headline:"Short Form Scripts With Hooks Viewers Cannot Ignore",
+  intro:"Short video rewards clarity and pace. I write scripts that open with tension, deliver one strong idea and end with a reason to comment, share, follow or buy.",
+  problems:[["Viewers swipe away immediately","A slow opening gives the algorithm and audience no reason to stay."],["The idea is too broad","One short video should make one memorable point."],["The ending feels flat","A weak close loses comments, shares and profile visits."],["Captions do not support the message","On screen text should reinforce the hook and key line."]],
+  deliverables:["YouTube Shorts scripts","TikTok and Instagram Reels scripts","LinkedIn video scripts","Hook and caption options","Series concepts and episode scripts","Book, product and service promos"],
+  approach:[["Start with the tension","The first line creates a question, surprise or clear promise."],["Cut to one idea","Every line must move the viewer toward the payoff."],["Write for visuals","Directions cover graphics, cuts, captions and sound."],["End with interaction","The close invites a comment, follow, click or share."]],
+  samples:["the-voicemail","charles-leclerc-response"],
+  faqs:[["Can you write a series?","Yes. I can create a repeatable format with varied hooks and topics."],["Do you write captions too?","Yes. Captions and on screen text can be included with each script."],["Can you adapt a long video into shorts?","Yes. I can identify strong moments and rewrite them as standalone short scripts."]]
+});
+addWritingService({
+  slug:"ebook-ghostwriting",name:"Ebook and Ghostwriting",icon:"book",
+  card:"Ebooks, guides, lead magnets and ghostwritten chapters shaped from your ideas, notes, interviews and expertise.",
+  benefits:["Your ideas organised into a clear book structure","A voice that sounds like you","Chapters edited for flow and readability"],
+  headline:"Turn Your Expertise Into an Ebook Readers Finish",
+  intro:"You may have the knowledge but not the time to shape it into a book. I help turn notes, recordings and ideas into a structured ebook or guide with clear chapters, practical examples and a consistent voice.",
+  problems:[["Your ideas are scattered","Notes and recordings need structure before they become a book."],["The draft sounds unlike you","Ghostwriting should preserve your voice and point of view."],["Chapters repeat the same point","A clear outline prevents overlap and keeps momentum."],["Readers need practical value","Examples, exercises and summaries make guidance usable."]],
+  deliverables:["Ebooks and lead magnets","Business and educational guides","Ghostwritten chapters","Book outlines and chapter plans","Workbooks and checklists","Author introductions and conclusions"],
+  approach:[["Capture your material","I work from notes, interviews, recordings and existing content."],["Build the outline","Chapters follow a logical reader journey."],["Draft in your voice","Language and examples reflect how you teach and speak."],["Edit for flow","Repetition, gaps and unclear sections are resolved."]],
+  samples:["christmas-truce-1914","home-that-does-everything"],
+  faqs:[["Do I keep full ownership?","Yes. Ghostwritten work is created for you to publish under your name, subject to the agreement we make."],["Can you work from voice notes?","Yes. Clear recordings and notes can become outlines and chapters."],["Can you also write the trailer?","Yes. Book trailer scripts, launch emails and social posts can be added."]]
+});
+addWritingService({
+  slug:"editing-proofreading-script-polishing",name:"Editing, Proofreading and Script Polishing",icon:"edit",
+  card:"Careful editing for articles, scripts, ebooks and website copy, improving grammar, clarity, flow, accuracy and voice.",
+  benefits:["Grammar and punctuation corrected","Awkward sentences made clear","Structure and repetition improved"],
+  headline:"Editing That Makes Good Writing Clear, Confident and Ready",
+  intro:"A strong draft can still lose readers through unclear structure, repeated ideas or small errors. I edit for grammar, clarity, flow and audience fit while protecting your voice and meaning.",
+  problems:[["Errors reduce trust","Spelling and grammar mistakes make professional work look careless."],["Sentences are hard to follow","Long or awkward wording hides good ideas."],["The structure feels uneven","Sections may repeat, arrive too early or lack transitions."],["Scripts do not sound natural","Spoken lines need rhythm, breath and clear emphasis."]],
+  deliverables:["Proofreading","Copy editing","Script polishing","Article and ebook editing","Website copy review","Fact and consistency checks"],
+  approach:[["Read for meaning first","I understand the purpose before changing sentences."],["Fix structure and flow","Headings, order and transitions are improved."],["Polish language","Grammar, clarity, tone and repetition are addressed."],["Final quality check","Names, numbers, links and formatting are reviewed."]],
+  samples:["crime-and-body-cameras","celebrities-straight-face"],
+  faqs:[["Will you change my voice?","No. Editing should make your voice clearer, not replace it."],["Can you edit AI generated drafts?","Yes. I can remove repetition, improve accuracy and make the writing sound human."],["Do you use tracked changes?","Where the format allows, changes can be shown so you can review them."]]
+});
+addWritingService({
+  slug:"real-estate-business-content",name:"Real Estate and Business Content Writing",icon:"target",
+  card:"Website content, property stories, area guides, articles and video scripts that help agencies and businesses win trust.",
+  benefits:["Complex services explained clearly","Property and area stories with human detail","Content designed for qualified enquiries"],
+  headline:"Real Estate and Business Content That Builds Trust Before the Call",
+  intro:"Buyers, sellers and clients choose people they understand and trust. I write clear website content, property stories, local guides and scripts that explain your expertise and make the next step easy.",
+  problems:[["Your website sounds generic","Visitors cannot see why your agency or business is different."],["Listings lack a story","Features alone do not help buyers imagine life in a home."],["Services are hard to understand","Processes, fees and timelines need plain language."],["Content does not generate enquiries","Every page should answer questions and invite a clear next step."]],
+  deliverables:["Real estate website copy","Property descriptions and stories","Area and neighbourhood guides","Seller and buyer articles","Agency video scripts","Case studies and client stories"],
+  approach:[["Understand your market","I learn your area, clients, services and proof."],["Write for buyer questions","Content answers cost, process, timing and trust concerns."],["Add human detail","Homes and businesses are presented through lived value."],["Guide the enquiry","Calls to action are clear and appropriate to the page."]],
+  samples:["home-that-does-everything","how-costco-makes-billions"],
+  faqs:[["Do you write for agencies outside your country?","Yes. I research the market, terminology and audience for each location."],["Can you write property video scripts?","Yes. Scripts can cover tours, area guides, seller advice and agency introductions."],["Can you improve existing listings?","Yes. I can make descriptions clearer, warmer and more specific without inventing features."]]
+});
+addWritingService({
+  slug:"press-releases-brand-stories",name:"Press Releases and Brand Stories",icon:"spark",
+  card:"Announcements, founder stories, company profiles and brand narratives that give journalists and customers a clear story.",
+  benefits:["News presented with a clear angle","Founder and company voice captured","Quotes and facts organised for media use"],
+  headline:"Brand Stories and Announcements People Remember",
+  intro:"A launch, milestone or company change deserves more than a list of facts. I shape announcements and brand stories around the people, problem and change that make your news worth reading.",
+  problems:[["The announcement has no angle","Facts without a story are easy for readers and journalists to ignore."],["Your company history feels flat","Milestones need tension, choices and meaning."],["Quotes sound corporate","Human language makes leaders and founders more credible."],["Key facts are buried","Dates, figures and next steps should be easy to find."]],
+  deliverables:["Press releases","Founder and leadership stories","Company profiles","Product and book launch stories","Media backgrounders","Brand narrative documents"],
+  approach:[["Find the news angle","I identify what changed and why it matters."],["Gather the human story","People, decisions and customer impact give the announcement life."],["Organise the facts","Key details are clear, accurate and easy to quote."],["Close with next steps","Readers know where to learn more or make contact."]],
+  samples:["investigative-news-script","not-making-enough-sales"],
+  faqs:[["Can you write a launch announcement?","Yes. Books, products, services, partnerships and company milestones are all suitable."],["Do you interview founders?","I can work from your answers, notes or a recorded conversation."],["Can you create a media kit story?","Yes. Company background, founder bio and key messages can be written together."]]
+});
+
+var PROCESS = [
+  ["01","Research","search","Understand the subject, target audience, project objectives and relevant information."],
+  ["02","Planning","plan","Develop the content angle, outline, structure and messaging strategy."],
+  ["03","Writing","pen","Create clear, informative, engaging and well structured content."],
+  ["04","Editing","edit","Review grammar, accuracy, clarity, readability and storytelling."],
+  ["05","Delivery","send","Deliver polished content ready for publication or production."]
+];
+
+var REVIEWS = [
+  ["Clear Communication","chat","You will always know what I am working on, what I need from you and when to expect delivery. Questions are answered directly and promptly."],
+  ["Research and Accuracy","search","Claims are checked against credible sources before they reach your page or your script. Your audience can trust what you publish."],
+  ["Attention to Detail","shield","Grammar, structure, consistency and tone are reviewed carefully, so the final content feels polished from the first line to the last."],
+  ["Professional Delivery","clock","Work arrives organised, clearly formatted and ready to publish or produce, with deadlines treated as commitments."],
+  ["Audience Focused Content","target","Every piece is written for the people you want to reach, in language they understand and a structure they can follow."]
+];
+
+var EXPERTISE = ["Technical Writing","YouTube Scriptwriting","Book Trailer Scripts","AI and SaaS Content","Website Copywriting","Articles and Ebooks","Editing and Proofreading","Research and Storytelling"];
+
+/* ---------- Social and contact links ---------- */
+var SOCIALS = [
+  { key:"upwork", label:"Upwork", badge:"Up", note:"Hire me for technical writing and scriptwriting contracts." },
+  { key:"fiverr", label:"Fiverr", badge:"Fi", note:"Order technical writing and scriptwriting services." },
+  { key:"gmail", label:"Gmail", badge:"mail", note:PROFILE.email },
+  { key:"linkedin", label:"LinkedIn", badge:"in", note:"Connect professionally and follow my work." },
+  { key:"whatsapp", label:"WhatsApp", badge:"Wa", note:"Message me about your project at +234 803 909 7053." }
+];
+function socialHref(key){
+  if (key === "gmail") return "mailto:" + PROFILE.email;
+  if (key === "whatsapp") return PROFILE.whatsapp ? "https://wa.me/" + PROFILE.whatsapp.replace(/\D/g,"") : "";
+  return PROFILE[key] || "";
+}
+var toastTimer = null;
+function showToast(html){
+  var toast = document.getElementById("toast");
+  toast.innerHTML = html;
+  toast.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function(){ toast.classList.remove("show"); }, 5200);
+}
+function socialClick(e, key, label){
+  if (socialHref(key)) return;
+  e.preventDefault();
+  showToast("My " + label + " link is coming soon. For now, please email me at <a href=\"mailto:" + PROFILE.email + "\">" + PROFILE.email + "</a>.");
+}
+function bindSocials(scope){
+  scope.querySelectorAll("[data-social]").forEach(function(el){
+    var key = el.getAttribute("data-social");
+    var label = el.getAttribute("data-label");
+    var href = socialHref(key);
+    if (href && el.tagName === "A") {
+      el.setAttribute("href", href);
+      if (key !== "gmail") { el.setAttribute("target","_blank"); el.setAttribute("rel","noopener"); }
+    }
+    el.addEventListener("click", function(e){ socialClick(e, key, label); });
+  });
+}
+function renderChannels(targetId){
+  var box = document.getElementById(targetId || "channelList");
+  if (!box) return;
+  box.innerHTML = SOCIALS.map(function(s){
+    var href = socialHref(s.key);
+    var badge = s.badge === "mail" ? ICONS.mail : esc(s.badge);
+    var soon = href ? "" : '<span class="soon">Link coming soon</span>';
+    return '<a class="channel" href="' + (href || "#contact") + '" data-social="' + s.key + '" data-label="' + s.label + '">' +
+      '<span class="channel-icon" aria-hidden="true">' + badge + '</span>' +
+      '<span><h3>' + s.label + '</h3><p>' + esc(s.note) + '</p></span>' + soon + '</a>';
+  }).join("") +
+  '<p style="font-size:14.5px;margin-top:20px">Tell me about your topic, audience and timeline. The more detail you share, the more useful my first reply will be.</p>';
+  bindSocials(box);
+}
+function renderFootSocials(){
+  var box = document.getElementById("footSocials");
+  box.innerHTML = SOCIALS.map(function(s){
+    var href = socialHref(s.key);
+    var badge = s.badge === "mail" ? ICONS.mail : esc(s.badge);
+    return '<li><a href="' + (href || "#contact") + '" data-social="' + s.key + '" data-label="' + s.label + '">' +
+      '<span class="soc-badge" aria-hidden="true">' + badge + '</span>' + s.label +
+      (href ? "" : ' <span style="color:#D8BCC8;font-size:13px">(link coming soon)</span>') + '</a></li>';
+  }).join("");
+  bindSocials(box);
+}
+
+/* ---------- Reusable contact form ---------- */
+var formCounter = 0;
+function formHTML(preselect, heading, intro){
+  formCounter++;
+  var p = "f" + formCounter + "-";
+  var options = SERVICES.map(function(s){
+    return '<option' + (s.name === preselect ? " selected" : "") + '>' + esc(s.name) + '</option>';
+  }).join("");
+  return '<div class="form-card">' +
+    '<h3>' + esc(heading) + '</h3><p class="form-intro">' + esc(intro) + '</p>' +
+    '<form class="inquiry-form" novalidate data-preselect="' + esc(preselect || "") + '">' +
+    '<div class="form-row">' +
+      '<div class="field" data-field="name"><label for="' + p + 'name">Full Name</label>' +
+      '<input id="' + p + 'name" name="name" type="text" autocomplete="name" placeholder="Your name">' +
+      '<p class="err">Please enter your name.</p></div>' +
+      '<div class="field" data-field="email"><label for="' + p + 'email">Email Address</label>' +
+      '<input id="' + p + 'email" name="email" type="email" autocomplete="email" placeholder="you@company.com">' +
+      '<p class="err">Please enter a valid email address.</p></div>' +
+    '</div>' +
+    '<div class="form-row">' +
+      '<div class="field" data-field="service"><label for="' + p + 'service">Service Required</label>' +
+      '<select id="' + p + 'service" name="service"><option value="">Select a service</option>' + options +
+      '<option>Something else</option></select>' +
+      '<p class="err">Please choose a service.</p></div>' +
+      '<div class="field"><label for="' + p + 'budget">Project Budget <span class="opt">(optional)</span></label>' +
+      '<input id="' + p + 'budget" name="budget" type="text" placeholder="For example, 300 to 500 dollars"></div>' +
+    '</div>' +
+    '<div class="field" data-field="details"><label for="' + p + 'details">Project Details</label>' +
+    '<textarea id="' + p + 'details" name="details" placeholder="What are you creating? Who is it for? Any deadline or reference links?"></textarea>' +
+    '<p class="err">Please add a few details about your project, at least 20 characters.</p></div>' +
+    '<div class="hp" aria-hidden="true"><label>Leave this field empty<input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>' +
+    '<button class="btn btn-primary" type="submit" style="width:100%">Submit Inquiry ' + ICONS.send + '</button>' +
+    '<p class="form-note">Submitting opens your email app with your message addressed to me. Just press send there to deliver it.</p>' +
+    '<div class="form-success" role="status"><h4>Your message is ready to send</h4>' +
+    '<p>Your email app should now be open with everything filled in. If it did not open, copy your message and email it to <strong>' + PROFILE.email + '</strong>.</p>' +
+    '<div class="row"><button class="btn btn-wine copy-btn" type="button">Copy My Message</button>' +
+    '<span class="copy-status"></span></div></div>' +
+    '</form></div>';
+}
+function bindForm(form){
+  var lastMessage = "";
+  function setValid(name, ok){
+    form.querySelector('[data-field="' + name + '"]').classList.toggle("invalid", !ok);
+    return ok;
+  }
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    if (form.elements.website.value) return;
+    var name = form.elements.name.value.trim();
+    var email = form.elements.email.value.trim();
+    var service = form.elements.service.value;
+    var budget = form.elements.budget.value.trim();
+    var details = form.elements.details.value.trim();
+    var ok = true;
+    ok = setValid("name", name.length > 1) && ok;
+    ok = setValid("email", /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) && ok;
+    ok = setValid("service", service !== "") && ok;
+    ok = setValid("details", details.length >= 20) && ok;
+    if (!ok) {
+      var bad = form.querySelector(".field.invalid input, .field.invalid select, .field.invalid textarea");
+      if (bad) bad.focus();
+      return;
+    }
+    lastMessage = "Hi Goodness,\n\n" + details + "\n\nName: " + name +
+      "\nEmail: " + email + "\nService required: " + service +
+      (budget ? "\nProject budget: " + budget : "");
+    var subject = "New project inquiry: " + service + ", from " + name;
+    var mail = document.createElement("a");
+    mail.href = "mailto:" + PROFILE.email + "?subject=" + encodeURIComponent(subject) +
+      "&body=" + encodeURIComponent(lastMessage);
+    document.body.appendChild(mail);
+    mail.click();
+    mail.remove();
+    form.querySelector(".form-success").classList.add("show");
+    form.querySelector(".copy-status").textContent = "";
+  });
+  ["name","email","service","details"].forEach(function(n){
+    form.elements[n].addEventListener("input", function(){
+      this.closest(".field").classList.remove("invalid");
+    });
+  });
+  form.querySelector(".copy-btn").addEventListener("click", function(){
+    var status = form.querySelector(".copy-status");
+    if (navigator.clipboard && lastMessage) {
+      navigator.clipboard.writeText(lastMessage).then(function(){
+        status.textContent = "Copied.";
+      }, function(){ status.textContent = "Copy failed. Please select the text manually."; });
+    } else {
+      status.textContent = "Copy is unavailable in this browser.";
+    }
+  });
+}
+function mountForm(slot, preselect, heading, intro){
+  slot.innerHTML = formHTML(preselect, heading, intro);
+  bindForm(slot.querySelector("form"));
+}
+
+/* ---------- Cards and page rendering ---------- */
+function projectBySlug(slug){
+  return PROJECTS.filter(function(p){ return p.slug === slug; })[0];
+}
+function coverPath(p){ return "assets/covers/" + p.slug + ".jpg"; }
+function projectCard(p, featured){
+  return '<article class="proj' + (featured ? " featured reveal" : "") + '" data-group="' + p.group + '">' +
+    '<div class="cover"><img src="' + coverPath(p) + '" alt="Cover photograph for ' + esc(p.title) + '" width="1200" height="675" loading="lazy">' +
+    '<span class="cover-cat">' + esc(p.category) + '</span></div>' +
+    '<div class="proj-body"><p class="proj-format">' + esc(p.format) + '</p>' +
+    '<h3>' + esc(p.title) + '</h3><p class="desc">' + esc(p.desc) + '</p>' +
+    '<div class="proj-foot"><a class="view-btn" href="#project-' + p.slug + '">View Case Study ' + ICONS.arrow + '</a>' +
+    '<span class="proj-cat">Case study inside</span></div></div></article>';
+}
+function serviceCard(s, i){
+  return '<article class="svc"><span class="svc-num">' + (i + 1 < 10 ? "0" : "") + (i + 1) + '</span>' +
+    '<div class="svc-icon">' + ICONS[s.icon] + '</div>' +
+    '<h3>' + esc(s.name) + '</h3><p>' + esc(s.card) + '</p>' +
+    '<ul>' + s.benefits.map(function(b){ return "<li>" + ICONS.check + "<span>" + esc(b) + "</span></li>"; }).join("") + '</ul>' +
+    '<a class="view-btn" href="#service-' + s.slug + '">View Service ' + ICONS.arrow + '</a></article>';
+}
+function processHTML(){
+  return PROCESS.map(function(s){
+    return '<div class="step"><div class="step-icon">' + ICONS[s[2]] + '</div>' +
+      '<div><p class="step-num">' + s[0] + '</p><h3>' + esc(s[1]) + '</h3><p>' + esc(s[3]) + '</p></div></div>';
+  }).join("");
+}
+function reviewsHTML(){
+  return REVIEWS.map(function(r){
+    return '<article class="review-card"><div class="review-icon">' + ICONS[r[1]] + '</div>' +
+      '<h3>' + esc(r[0]) + '</h3><p>' + esc(r[2]) + '</p></article>';
+  }).join("");
+}
+function pageHero(kicker, title, lede, dark){
+  return '<div class="page-hero' + (dark ? " dark" : "") + '">' +
+    '<a class="back-btn" href="#home">' + ICONS.back + ' Back to Home</a>' +
+    '<p class="kicker" style="display:flex' + (dark ? ";color:#F6DDE5" : "") + '">' + esc(kicker) + '</p>' +
+    '<h1>' + esc(title) + '</h1><p class="page-lede">' + esc(lede) + '</p>' +
+    '<div class="page-cta"><a class="btn btn-primary" href="#page-contact">Hire Me ' + ICONS.arrow + '</a>' +
+    '<a class="btn btn-ghost" href="#work">Explore My Work</a></div></div>';
+}
+function inquirySection(heading, text){
+  return '<div class="page-form-section" id="page-contact"><div class="contact-grid">' +
+    '<div><span class="kicker">Project Inquiry</span><h2>' + esc(heading) + '</h2>' +
+    '<p style="margin-top:16px;font-size:17px">' + esc(text) + '</p>' +
+    '<p style="margin-top:16px">You can also email me directly at <a href="mailto:' + PROFILE.email + '" style="font-weight:800;text-decoration:underline">' + PROFILE.email + '</a>.</p></div>' +
+    '<div data-page-form></div></div></div>';
+}
+function aboutCardsHTML(){
+  return '<div class="about-grid">' +
+    '<article class="about-card"><div class="card-icon">' + ICONS.target + '</div><h3>Who I Am</h3>' +
+    '<p>I am Goodness Augustine, a freelance Technical Writer and YouTube Scriptwriter specializing in AI, SaaS, Technology and Business Content. I also write book trailer scripts, website copy, articles, ebooks, emails and short form content for brands, creators and authors.</p></article>' +
+    '<article class="about-card"><div class="card-icon">' + ICONS.pen + '</div><h3>What I Do</h3>' +
+    '<p>I help businesses, technology companies, SaaS brands, real estate agencies, authors and content creators communicate complex ideas through clear writing and engaging scripts. Whether you need documentation, a landing page, a trailer or a full video script, I make your message easy to follow and worth finishing.</p></article>' +
+    '<article class="about-card"><div class="card-icon">' + ICONS.spark + '</div><h3>My Expertise</h3>' +
+    '<ul class="expertise">' + EXPERTISE.map(function(x){ return "<li>" + ICONS.check + "<span>" + esc(x) + "</span></li>"; }).join("") + '</ul></article>' +
+    '<article class="about-card"><div class="card-icon">' + ICONS.search + '</div><h3>My Approach</h3>' +
+    '<p>Every project starts with research and a clear understanding of your audience. I focus on clarity, storytelling, accuracy and quality, so your readers and viewers understand the idea, trust your expertise and know what to do next.</p></article>' +
+  '</div>';
+}
+function testimonialsHTML(){
+  var card = '<article class="testi"><p class="quote-mark" aria-hidden="true">&ldquo;</p>' +
+    '<p class="feedback">Client testimonial coming soon. This space is reserved for feedback from a completed project.</p>' +
+    '<div class="testi-person"><span class="testi-avatar" aria-hidden="true">?</span>' +
+    '<span><h3>Client Name</h3><p>Position, Company</p></span></div></article>';
+  return '<div class="testi-grid">' + card + card + card + '</div>' +
+    '<p class="testi-note">Worked with me before? I would value your feedback. <a href="#page-contact">Send it through the form below</a> and, with your permission, it can be featured here.</p>';
+}
+function sampleLibraryHTML(){
+  var covers = {
+    "assets/asset-010.pdf": "5-ai-tools",
+    "assets/asset-014.pdf": "how-nvidia-makes-money",
+    "assets/asset-013.pdf": "i-built-an-ai-assistant",
+    "assets/asset-018.pdf": "the-voicemail",
+    "assets/asset-016.pdf": "software-tutorial-ai-blog-post",
+    "assets/asset-008.pdf": "agentic-ai-explained",
+    "assets/asset-017.pdf": "why-you-are-busy",
+    "assets/asset-009.pdf": "how-costco-makes-billions",
+    "assets/asset-015.pdf": "stop-chasing-payments",
+    "assets/asset-011.pdf": "christmas-truce-1914",
+    "assets/asset-012.pdf": "home-that-does-everything",
+    "assets/asset-019.pdf": "8-places-in-japan",
+    "assets/asset-020.pdf": "celebrities-straight-face",
+    "assets/asset-021.pdf": "charles-leclerc-response",
+    "assets/asset-022.pdf": "crime-and-body-cameras",
+    "assets/asset-023.pdf": "godzilla-x-kong-supernova",
+    "assets/asset-024.pdf": "why-maybach-stick-shifts",
+    "assets/asset-025.zip": "investigative-news-script"
+  };
+  return '<div class="library-grid">' + SAMPLE_FILES.map(function(f){
+    return '<article class="file-card">' +
+      '<img class="file-cover" src="assets/covers/' + covers[f[3]] + '.jpg" alt="Cover photograph for ' + esc(f[0]) + '" width="1200" height="675" loading="lazy">' +
+      '<div class="file-body"><p class="file-meta">' + ICONS.doc + '<span>' + esc(f[2]) + '</span></p>' +
+      '<h3>' + esc(f[0]) + '</h3><p>' + esc(f[1]) + '</p>' +
+      '<div class="sample-actions"><a href="' + f[3] + '" target="_blank" rel="noopener">Open Sample ' + ICONS.arrow + '</a>' +
+      '<a href="' + f[3] + '" download>Download ' + ICONS.download + '</a></div></div></article>';
+  }).join("") + '</div>';
+}
+function renderPage(name){
+  var view = document.getElementById("pageView");
+  var title = "";
+  var preselect = "";
+  var formHeading = "Start Your Project";
+  var body = "";
+
+  if (name === "about") {
+    title = "About";
+    body = '<div class="page-hero"><div class="page-hero-split">' +
+      '<figure class="about-portrait"><img src="assets/asset-003.jpg" alt="Portrait of Goodness Augustine in a burgundy blazer" width="900" height="1080"></figure>' +
+      '<div class="about-hero-copy"><a class="back-btn" href="#home">' + ICONS.back + ' Back to Home</a>' +
+      '<p class="kicker" style="display:flex;margin-top:34px">About Goodness Augustine</p>' +
+      '<h1>Words That Simplify Technology. Stories That Keep People Watching.</h1>' +
+      '<p class="page-lede">I am a Technical Writer and YouTube Scriptwriter helping technology brands, SaaS companies, businesses, creators and authors turn complex ideas into clear content and engaging stories.</p>' +
+      '<div class="page-tags"><span>Technical Writing</span><span>YouTube Scripts</span><span>Book Trailers</span><span>AI and SaaS</span><span>Website Copy</span><span>Editing</span></div>' +
+      '<div class="page-cta"><a class="btn btn-primary" href="#page-contact">Hire Me ' + ICONS.arrow + '</a><a class="btn btn-ghost" href="#work">Explore My Work</a></div>' +
+      '</div></div></div>' +
+      '<div class="page-body"><div class="sec-head"><span class="kicker">My Story and Strengths</span>' +
+      '<h2>Accurate Writing With a Human Voice</h2>' +
+      '<p>Good content does two jobs at once. It must be accurate, and it must be readable. I build both into every project from the start.</p></div>' +
+      aboutCardsHTML() + inquirySection("Tell Me About Your Project", "Share your topic, audience and timeline. I will reply with questions, next steps and a clear plan.") + '</div>';
+  } else if (name === "work") {
+    title = "Selected Work";
+    preselect = "YouTube Scriptwriting";
+    formHeading = "Start a Project Like These Samples";
+    body = pageHero("Selected Work", "Writing Samples Across Technology, Business, Books and Storytelling",
+      "Browse twenty three sample projects, each with its own cover picture and case study, and open the original files I supplied for this portfolio. The collection covers AI, SaaS, business documentaries, history, travel, entertainment, articles, tutorials and short form scripts.") +
+      '<div class="page-body"><div class="sec-head"><span class="kicker">Sample Projects</span><h2>Explore the Portfolio</h2>' +
+      '<p>Use the filters to focus on a format or subject. Each sample opens with its cover picture and case study: the challenge, my approach, what the writing covers and the source file.</p></div>' +
+      '<div class="filters" role="group" aria-label="Filter projects by category">' +
+      '<button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All Projects</button>' +
+      '<button class="filter-btn" type="button" data-filter="ai" aria-pressed="false">AI and Technology</button>' +
+      '<button class="filter-btn" type="button" data-filter="business" aria-pressed="false">Business and SaaS</button>' +
+      '<button class="filter-btn" type="button" data-filter="productivity" aria-pressed="false">Productivity</button>' +
+      '<button class="filter-btn" type="button" data-filter="documentary" aria-pressed="false">Documentary and History</button>' +
+      '<button class="filter-btn" type="button" data-filter="entertainment" aria-pressed="false">Entertainment and Short Form</button>' +
+      '<button class="filter-btn" type="button" data-filter="writing" aria-pressed="false">Articles and Tutorials</button></div>' +
+      '<div class="proj-grid compact" id="projGrid">' + PROJECTS.map(function(p){ return projectCard(p,false); }).join("") + '</div>' +
+      '<div class="page-section"><div class="sec-head"><span class="kicker">Complete Sample Library</span><h2>Open or Download Every Sample File</h2>' +
+      '<p>These are the eighteen files added to the website. Some are collections containing more than one script, so the project cards above help you find each individual piece.</p></div>' +
+      sampleLibraryHTML() + '</div>' +
+      inquirySection("Want Writing Like This for Your Brand or Channel?", "Tell me about your topic and audience. I will reply with next steps and a clear plan.") + '</div>';
+  } else if (name === "services") {
+    title = "Services";
+    formHeading = "Start Your Writing Project";
+    body = pageHero("Services", "Everything Concerning Writing, in One Place",
+      "Technical writing, YouTube scripts, book trailer scripts, website copy, articles, emails, ebooks, editing and brand stories. Open any service for deliverables, workflow, samples, questions and a dedicated inquiry form.") +
+      '<div class="page-body"><div class="svc-grid">' + SERVICES.map(serviceCard).join("") + '</div>' +
+      '<div class="hire-band"><div><h2>Need a combination of formats?</h2>' +
+      '<p>A launch may need a landing page, trailer script, emails and social posts. Tell me the goal and I will help you choose the right mix.</p></div>' +
+      '<a class="btn" href="#page-contact">Discuss My Project ' + ICONS.arrow + '</a></div>' +
+      inquirySection("Tell Me What You Need Written", "Choose the closest service in the form, or select Something else and describe the project in your own words.") + '</div>';
+  } else if (name === "process") {
+    title = "Process";
+    body = pageHero("Process", "From Research to Publication or Production",
+      "A clear five step workflow for articles, scripts, website copy, book trailers and every other writing project. You will know what I need, what happens next and when delivery is due.") +
+      '<div class="page-body"><div class="process">' + processHTML() + '</div>' +
+      '<div class="page-section"><div class="sec-head"><span class="kicker">What Happens at Each Step</span><h2>A Dependable Workflow</h2></div>' +
+      '<div class="problem-grid">' +
+      '<article class="problem"><h3>01. Research</h3><p>I study your subject, audience, competitors, source material and project goal. Claims are checked before they shape the draft.</p></article>' +
+      '<article class="problem"><h3>02. Planning</h3><p>We agree the angle, outline, structure, tone and call to action. For scripts, this includes the hook and section flow.</p></article>' +
+      '<article class="problem"><h3>03. Writing</h3><p>I create a clear and engaging draft in the format you need, with headings, visual cues or production notes where useful.</p></article>' +
+      '<article class="problem"><h3>04. Editing</h3><p>Grammar, accuracy, clarity, readability, repetition and storytelling are reviewed carefully.</p></article>' +
+      '<article class="problem"><h3>05. Delivery</h3><p>You receive polished content ready for publication or production, organised so your team can use it immediately.</p></article>' +
+      '<article class="problem"><h3>Revisions</h3><p>Feedback is welcomed. Reasonable revisions refine tone, emphasis and detail so the final work fits your goal.</p></article>' +
+      '</div></div>' +
+      inquirySection("Ready to Start Step One?", "Tell me about your project and deadline. I will reply with the research questions and next steps.") + '</div>';
+  } else if (name === "reviews") {
+    title = "Reviews";
+    body = pageHero("Reviews", "What to Expect When You Work With Me",
+      "These working standards guide every project, from the first message to final delivery. They are separate from client testimonials and describe the service you can expect.") +
+      '<div class="page-body"><div class="review-grid">' + reviewsHTML() + '</div>' +
+      '<div class="hire-band"><div><h2>Clear process. Careful research. Polished delivery.</h2>' +
+      '<p>Tell me what you are creating and I will explain exactly how I would approach it.</p></div>' +
+      '<a class="btn" href="#page-contact">Start a Conversation ' + ICONS.arrow + '</a></div>' +
+      inquirySection("Tell Me About Your Project", "Share your goals, audience and timeline. I will reply with questions and a clear plan.") + '</div>';
+  } else if (name === "testimonials") {
+    title = "Testimonials";
+    body = pageHero("Testimonials", "Client Feedback",
+      "Real client testimonials will appear here as projects are completed. The spaces below are reserved for verified feedback, with no invented reviews or endorsements.") +
+      '<div class="page-body">' + testimonialsHTML() +
+      inquirySection("Worked With Me Before?", "Send your feedback through this form. With your permission, it can be featured on this page with your name, role and company.") + '</div>';
+  } else if (name === "contact") {
+    title = "Contact";
+    body = pageHero("Contact", "Have a Project in Mind? Let Us Make It Happen.",
+      "Looking for a technical writer, YouTube scriptwriter, book trailer writer or content partner? Tell me about your project below and I will reply with next steps.") +
+      '<div class="page-body" id="page-contact"><div class="contact-grid">' +
+      '<div id="pageChannelList"></div><div data-page-form></div></div></div>';
+  }
+
+  view.innerHTML = '<div class="page"><div class="wrap">' + body + '</div></div>';
+  var slot = view.querySelector("[data-page-form]");
+  if (slot) {
+    mountForm(slot, preselect, formHeading,
+      "Share a few details and I will reply with next steps, questions and a clear plan for your content.");
+  }
+  if (name === "work") bindFilters(view);
+  if (name === "contact") renderChannels("pageChannelList");
+  document.title = title + " | Goodness Augustine";
+}
+function renderHome(){
+  var featured = PROJECTS.filter(function(p){ return p.featured; });
+  document.getElementById("featuredGrid").innerHTML = featured.map(function(p,i){
+    return projectCard(p, i === 0);
+  }).join("");
+
+  var homeServices = ["technical-writing","youtube-scriptwriting","book-trailer-scripts","ai-content-writing","saas-content-writing","website-landing-page-copywriting","blog-article-writing","editing-proofreading-script-polishing"];
+  document.getElementById("homeSvcGrid").innerHTML = homeServices.map(function(slug){
+    var s = SERVICES.filter(function(x){ return x.slug === slug; })[0];
+    return serviceCard(s, homeServices.indexOf(slug));
+  }).join("");
+
+  document.getElementById("processGrid").innerHTML = processHTML();
+  document.getElementById("servicesMenu").innerHTML =
+    '<li><a href="#services">All Writing Services <span aria-hidden="true">&rarr;</span></a></li>' +
+    SERVICES.map(function(s){
+      return '<li><a href="#service-' + s.slug + '">' + esc(s.name) + ' <span aria-hidden="true">&rarr;</span></a></li>';
+    }).join("");
+  document.getElementById("footServices").innerHTML = SERVICES.map(function(s){
+    return '<li><a href="#service-' + s.slug + '">' + esc(s.name) + '</a></li>';
+  }).join("");
+
+  renderChannels("channelList");
+  renderFootSocials();
+  mountForm(document.querySelector('[data-form-slot="home"]'), "",
+    "Start Your Project",
+    "Share a few details and I will reply with next steps, questions and a clear plan for your content.");
+}
+function bindFilters(scope){
+  var root = scope || document;
+  var btns = root.querySelectorAll(".filter-btn");
+  var grid = root.querySelector("#projGrid");
+  if (!grid) return;
+  btns.forEach(function(btn){
+    btn.addEventListener("click", function(){
+      btns.forEach(function(b){ b.setAttribute("aria-pressed","false"); });
+      btn.setAttribute("aria-pressed","true");
+      var f = btn.getAttribute("data-filter");
+      var shown = 0;
+      grid.querySelectorAll(".proj").forEach(function(card){
+        card.hidden = !(f === "all" || card.getAttribute("data-group") === f);
+        if (!card.hidden) {
+          card.classList.remove("in");
+          card.style.setProperty("--d", ((shown % 6) * 60) + "ms");
+          shown++;
+        }
+      });
+      void grid.offsetWidth;
+      grid.querySelectorAll(".proj:not([hidden])").forEach(function(card){
+        card.classList.add("in");
+      });
+    });
+  });
+}
+
+
+/* ---------- Service page ---------- */
+function sampleMini(slug){
+  var p = projectBySlug(slug);
+  if (!p) return "";
+  return '<article class="sample-mini">' +
+    '<img src="' + coverPath(p) + '" alt="Cover photograph for ' + esc(p.title) + '" width="1200" height="675" loading="lazy">' +
+    '<div class="sample-mini-body"><p class="proj-format">' + esc(p.format) + '</p>' +
+    '<h3>' + esc(p.title) + '</h3><p>' + esc(p.desc) + '</p>' +
+    '<a class="view-btn" href="#project-' + p.slug + '">View Case Study ' + ICONS.arrow + '</a></div></article>';
+}
+function renderService(s){
+  var view = document.getElementById("serviceView");
+  var others = SERVICES.filter(function(x){ return x.slug !== s.slug; }).map(function(x){
+    return '<a href="#service-' + x.slug + '">' + esc(x.name) + '</a>';
+  }).join("");
+  view.innerHTML =
+  '<div class="page"><div class="wrap">' +
+    '<div class="page-hero">' +
+      '<a class="back-btn" href="#services">' + ICONS.back + ' Back to Services</a>' +
+      '<p class="kicker" style="display:flex">' + esc(s.name) + '</p>' +
+      '<h1>' + esc(s.headline) + '</h1>' +
+      '<p class="page-lede">' + esc(s.intro) + '</p>' +
+      '<div class="page-cta"><a class="btn btn-primary" href="#service-contact">Hire Me ' + ICONS.arrow + '</a>' +
+      '<a class="btn btn-ghost" href="#work">Explore My Work</a></div>' +
+    '</div>' +
+    '<div class="page-body"><div class="page-grid"><div>' +
+      '<h2>Problems I Help You Solve</h2>' +
+      '<p class="lede">If any of these sound familiar, this service was designed for you.</p>' +
+      '<div class="problem-grid">' + s.problems.map(function(pr){
+        return '<article class="problem"><h3>' + esc(pr[0]) + '</h3><p>' + esc(pr[1]) + '</p></article>';
+      }).join("") + '</div>' +
+
+      '<div class="page-section"><h2>What You Receive</h2>' +
+      '<p>Every deliverable is researched, structured and edited before it reaches you, ready for publication or production.</p>' +
+      '<ul class="check-list">' + s.deliverables.map(function(d){
+        return "<li>" + ICONS.check + "<span>" + esc(d) + "</span></li>";
+      }).join("") + '</ul></div>' +
+
+      '<div class="page-section"><h2>My Approach and Workflow</h2>' +
+      '<div class="approach-list">' + s.approach.map(function(a, i){
+        return '<div class="approach-step"><span class="num">0' + (i + 1) + '</span>' +
+          '<div><h3>' + esc(a[0]) + '</h3><p>' + esc(a[1]) + '</p></div></div>';
+      }).join("") + '</div></div>' +
+
+      '<div class="page-section"><h2>Relevant Portfolio Samples</h2>' +
+      '<p>Examples of my writing that relate closely to this service.</p>' +
+      '<div class="sample-grid">' + s.samples.map(sampleMini).join("") + '</div></div>' +
+
+      '<div class="page-section"><h2>Frequently Asked Questions</h2>' +
+      '<div class="faq-list">' + s.faqs.map(function(f){
+        return '<details class="faq"><summary>' + esc(f[0]) + '</summary><p>' + esc(f[1]) + '</p></details>';
+      }).join("") + '</div></div>' +
+    '</div>' +
+    '<aside><div class="side-card"><h3>' + esc(s.name) + ' at a Glance</h3>' +
+      '<p>' + esc(s.card) + '</p>' +
+      '<ul>' + s.benefits.map(function(b){ return "<li>" + ICONS.check + "<span>" + esc(b) + "</span></li>"; }).join("") + '</ul>' +
+      '<a class="btn btn-primary" href="#service-contact">Hire Me for This Service</a>' +
+      '<p style="margin-top:16px;font-size:14px">Prefer email? Write to <a href="mailto:' + PROFILE.email + '" style="font-weight:800;text-decoration:underline">' + PROFILE.email + '</a>.</p>' +
+    '</div></aside></div>' +
+
+    '<div class="page-section" id="service-contact"><div class="contact-grid">' +
+      '<div><span class="kicker">Project Inquiry</span>' +
+      '<h2>Tell Me About Your ' + esc(s.name) + ' Project</h2>' +
+      '<p style="margin-top:16px;font-size:17px">The form is already set to ' + esc(s.name) + '. Share your topic, audience and timeline, and I will reply with next steps.</p>' +
+      '<p style="margin-top:16px">You can also reach me through the links in the footer, including Gmail, Upwork, Fiverr, LinkedIn and WhatsApp.</p></div>' +
+      '<div data-form-slot="service"></div>' +
+    '</div></div>' +
+
+    '<div class="hire-band"><div><h2>Ready to make your ideas clear?</h2>' +
+    '<p>Let us turn your expertise into content your audience understands, trusts and acts on.</p></div>' +
+    '<a class="btn" href="#service-contact">Hire Me ' + ICONS.arrow + '</a></div>' +
+
+    '<div class="page-section"><h2>Explore Other Services</h2>' +
+    '<div class="other-services">' + others + '</div></div>' +
+  '</div></div></div>';
+  mountForm(view.querySelector('[data-form-slot="service"]'), s.name,
+    "Start Your " + s.name + " Project",
+    "Share a few details about your project and I will reply with next steps and a clear plan.");
+}
+
+/* ---------- Project page ---------- */
+function renderProject(i){
+  var p = PROJECTS[i];
+  var cs = CASE_STUDIES[p.slug] || {challenge: p.desc, shows: []};
+  var view = document.getElementById("projectView");
+  var prev = PROJECTS[(i - 1 + PROJECTS.length) % PROJECTS.length];
+  var next = PROJECTS[(i + 1) % PROJECTS.length];
+  var relatedService = SERVICES.filter(function(s){ return s.name === p.service; })[0];
+  var middle = "";
+  if (cs.steps) {
+    middle = '<h3 class="cs-sub">How the Writing Was Built</h3><div>' +
+      cs.steps.map(function(step, n){
+        return '<div class="case-step"><span class="num">0' + (n + 1) + '</span><div><h3>' +
+          esc(step[0]) + '</h3><p>' + esc(step[1]) + '</p></div></div>';
+      }).join("") + '</div>';
+  } else {
+    middle = '<h3 class="cs-sub">What the Writing Covers</h3>' +
+      '<ul class="check-list">' + p.scope.map(function(x){
+        return "<li>" + ICONS.check + "<span>" + esc(x) + "</span></li>";
+      }).join("") + '</ul>';
+  }
+  view.innerHTML =
+  '<div class="page"><div class="wrap">' +
+    '<div class="page-hero dark"><div class="project-hero-grid"><div>' +
+      '<a class="back-btn" href="#work">' + ICONS.back + ' Back to Selected Work</a>' +
+      '<p class="kicker" style="display:flex;color:#F6DDE5">Sample Case Study, ' + esc(p.format) + '</p>' +
+      '<h1>' + esc(p.title) + '</h1>' +
+      '<p class="page-lede">' + esc(p.desc) + '</p>' +
+      '<div class="page-tags"><span>' + esc(p.category) + '</span><span>' + esc(p.format) + '</span><span>' + esc(p.service) + '</span></div>' +
+      '<div class="page-cta"><a class="btn btn-primary" href="' + p.file + '" target="_blank" rel="noopener">' + esc(p.fileLabel) + ' ' + ICONS.arrow + '</a>' +
+      '<a class="btn btn-ghost" href="#project-contact">Hire Me for Similar Writing</a></div>' +
+    '</div>' +
+    '<figure class="project-cover"><img src="' + coverPath(p) + '" alt="Cover photograph for ' + esc(p.title) + '" width="1200" height="675"></figure>' +
+    '</div></div>' +
+    '<div class="page-body"><div class="page-grid"><div class="case-study">' +
+      '<span class="kicker">Case Study</span>' +
+      '<h2>Behind This Sample</h2>' +
+      '<h3 class="cs-sub">The Challenge</h3><p class="lede">' + esc(cs.challenge) + '</p>' +
+      '<h3 class="cs-sub">How I Approached It</h3><p>' + esc(p.approach) + '</p>' +
+      middle +
+      '<div class="cs-shows"><h3>What This Sample Shows</h3><ul>' +
+      cs.shows.map(function(x){ return "<li>" + ICONS.check + "<span>" + esc(x) + "</span></li>"; }).join("") +
+      '</ul></div>' +
+      '<div class="sample-tools"><h3>Original Sample File</h3>' +
+      '<p>Open the file supplied for this portfolio sample, or download it to read offline. Collection files may contain related scripts as well as this project.</p>' +
+      '<div class="sample-actions"><a href="' + p.file + '" target="_blank" rel="noopener">Open Sample ' + ICONS.arrow + '</a>' +
+      '<a href="' + p.file + '" download>Download Sample ' + ICONS.download + '</a></div></div>' +
+    '</div>' +
+    '<aside><div class="side-card"><h3>Case Study at a Glance</h3>' +
+      '<p class="glance-row"><strong>Format:</strong> ' + esc(p.format) + '.</p>' +
+      '<p class="glance-row"><strong>Category:</strong> ' + esc(p.category) + '.</p>' +
+      '<p class="glance-row"><strong>Related service:</strong> ' + esc(p.service) + '.</p>' +
+      '<ul><li>' + ICONS.check + '<span>Research checked for accuracy</span></li>' +
+      '<li>' + ICONS.check + '<span>Structure built for attention</span></li>' +
+      '<li>' + ICONS.check + '<span>Clear and polished delivery</span></li></ul>' +
+      (relatedService ? '<a class="btn btn-primary" href="#service-' + relatedService.slug + '">View This Service</a>' : '') +
+      '<p style="margin-top:16px;font-size:14px">Prefer email? Write to <a href="mailto:' + PROFILE.email + '" style="font-weight:800;text-decoration:underline">' + PROFILE.email + '</a>.</p>' +
+    '</div></aside></div>' +
+
+    '<div class="detail-nav">' +
+      '<a class="btn btn-ghost" href="#project-' + prev.slug + '">' + ICONS.back + ' Previous Sample</a>' +
+      '<a class="btn btn-ghost" href="#project-' + next.slug + '">Next Sample ' + ICONS.arrow + '</a>' +
+    '</div>' +
+
+    '<div class="page-form-section" id="project-contact"><div class="contact-grid">' +
+      '<div><span class="kicker">Project Inquiry</span>' +
+      '<h2>Start a Project Like This One</h2>' +
+      '<p style="margin-top:16px;font-size:17px">The form is set to ' + esc(p.service) + '. Tell me about your topic, audience and timeline, and I will reply with next steps.</p></div>' +
+      '<div data-form-slot="project"></div>' +
+    '</div></div>' +
+  '</div></div></div>';
+
+  mountForm(view.querySelector('[data-form-slot="project"]'), p.service,
+    "Start Your Project",
+    "Share a few details and I will reply with next steps and a clear plan for your writing.");
+}
+
+
+/* ---------- Routing: every navigation item has its own page ---------- */
+var PAGE_ROUTES = ["about","work","services","process","reviews","testimonials","contact"];
+function showView(name){
+  document.getElementById("homeView").hidden = name !== "home";
+  document.getElementById("pageView").hidden = name !== "page";
+  document.getElementById("serviceView").hidden = name !== "service";
+  document.getElementById("projectView").hidden = name !== "project";
+}
+function setActiveNav(name){
+  document.querySelectorAll("[data-nav]").forEach(function(a){
+    a.classList.toggle("active", a.getAttribute("data-nav") === name);
+  });
+}
+function closeMenus(){
+  document.getElementById("navLinks").classList.remove("open");
+  document.getElementById("servicesDrop").classList.remove("open");
+  document.getElementById("menuBtn").setAttribute("aria-expanded","false");
+  document.getElementById("menuBtn").setAttribute("aria-label","Open menu");
+  document.getElementById("dropBtn").setAttribute("aria-expanded","false");
+}
+function route(){
+  var hash = location.hash.replace("#","");
+  closeMenus();
+
+  if (hash === "service-contact" || hash === "project-contact" || hash === "page-contact" || hash === "home-contact") {
+    var anchor = document.getElementById(hash);
+    if (anchor && !anchor.closest("[hidden]")) {
+      anchor.scrollIntoView({behavior:"smooth", block:"start"});
+      return;
+    }
+    if (hash === "home-contact") hash = "home";
+    else if (hash === "page-contact") hash = "contact";
+    else hash = "services";
+  }
+
+  if (hash === "case-study") hash = "project-how-costco-makes-billions";
+
+  if (hash.indexOf("service-") === 0) {
+    var slug = hash.slice("service-".length);
+    var svc = SERVICES.filter(function(s){ return s.slug === slug; })[0];
+    if (svc) {
+      renderService(svc);
+      showView("service");
+      prepMotion(document.getElementById("serviceView"));
+      setActiveNav("services");
+      window.scrollTo(0,0);
+      document.title = svc.name + " | Goodness Augustine";
+      return;
+    }
+  }
+
+  if (hash.indexOf("project-") === 0) {
+    var projectSlug = hash.slice("project-".length);
+    var idx = -1;
+    PROJECTS.forEach(function(p,i){ if (p.slug === projectSlug) idx = i; });
+    if (idx >= 0) {
+      renderProject(idx);
+      showView("project");
+      prepMotion(document.getElementById("projectView"));
+      setActiveNav("work");
+      window.scrollTo(0,0);
+      document.title = PROJECTS[idx].title + " | Goodness Augustine";
+      return;
+    }
+  }
+
+  if (PAGE_ROUTES.indexOf(hash) >= 0) {
+    renderPage(hash);
+    showView("page");
+    prepMotion(document.getElementById("pageView"));
+    setActiveNav(hash);
+    window.scrollTo(0,0);
+    return;
+  }
+
+  showView("home");
+  setActiveNav("home");
+  document.title = "Goodness Augustine | Technical Writer and YouTube Scriptwriter, AI, SaaS and Technology";
+  window.scrollTo(0,0);
+  revealSweep();
+}
+window.addEventListener("hashchange", route);
+
+
+/* ---------- Navigation behaviour ---------- */
+function bindNav(){
+  var menuBtn = document.getElementById("menuBtn");
+  var navLinks = document.getElementById("navLinks");
+  var drop = document.getElementById("servicesDrop");
+  var dropBtn = document.getElementById("dropBtn");
+  menuBtn.addEventListener("click", function(){
+    var open = navLinks.classList.toggle("open");
+    menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    menuBtn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+  });
+  dropBtn.addEventListener("click", function(e){
+    e.stopPropagation();
+    var open = drop.classList.toggle("open");
+    dropBtn.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  document.addEventListener("click", function(e){
+    if (!drop.contains(e.target)) {
+      drop.classList.remove("open");
+      dropBtn.setAttribute("aria-expanded","false");
+    }
+  });
+  document.addEventListener("keydown", function(e){
+    if (e.key === "Escape") { closeMenus(); closeChat(); }
+  });
+  navLinks.addEventListener("click", function(e){
+    if (e.target.closest("a")) closeMenus();
+  });
+}
+
+/* ---------- Reveal on scroll ---------- */
+var motionIO = null;
+function prepMotion(scope){
+  if (!scope) return;
+  var els = scope.querySelectorAll(".proj,.svc,.file-card,.sample-mini,.about-card,.review-card,.testi,.problem,.step,.channel");
+  els.forEach(function(el, i){
+    if (el.classList.contains("rise")) return;
+    el.classList.add("rise");
+    el.style.setProperty("--d", ((i % 6) * 70) + "ms");
+    if (motionIO) motionIO.observe(el); else el.classList.add("in");
+  });
+  /* Safety fallback: content must never stay hidden if observation
+     is delayed or the page is captured without scrolling. */
+  setTimeout(function(){
+    els.forEach(function(el){ el.classList.add("in"); });
+  }, 1600);
+}
+function bindMotion(){
+  document.documentElement.classList.add("motion");
+  if ("IntersectionObserver" in window) {
+    motionIO = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting) { en.target.classList.add("in"); motionIO.unobserve(en.target); }
+      });
+    }, { threshold: 0.08, rootMargin: "0px 0px -6% 0px" });
+  }
+  prepMotion(document.getElementById("homeView"));
+  var nav = document.querySelector(".nav");
+  var onScroll = function(){ nav.classList.toggle("scrolled", window.scrollY > 12); };
+  window.addEventListener("scroll", onScroll, { passive:true });
+  onScroll();
+}
+function revealSweep(){
+  document.querySelectorAll(".reveal:not(.in),.rise:not(.in)").forEach(function(el){
+    var r = el.getBoundingClientRect();
+    if (r.top < window.innerHeight * 1.15 && r.bottom > 0) el.classList.add("in");
+  });
+}
+function bindReveal(){
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
+    });
+  }, { threshold: 0.1 });
+  document.querySelectorAll(".reveal").forEach(function(el){ io.observe(el); });
+  window.addEventListener("scroll", revealSweep, { passive:true });
+  window.addEventListener("resize", revealSweep);
+  revealSweep();
+  setTimeout(function(){
+    document.querySelectorAll(".reveal").forEach(function(el){ el.classList.add("in"); });
+  }, 1800);
+}
+
+/* ---------- Chat assistant (rule based quick answers) ---------- */
+var CHAT_OPTIONS = [
+  "Tell me about your services.",
+  "Show me your portfolio.",
+  "I need a technical writer.",
+  "I need a YouTube scriptwriter.",
+  "How can I hire you?"
+];
+function chatReply(text){
+  var t = text.toLowerCase();
+  if (t.indexOf("book trailer") >= 0 || t.indexOf("trailer") >= 0 || t.indexOf("author") >= 0 || t.indexOf("book") >= 0) {
+    return 'I write <a href="#service-book-trailer-scripts">Book Trailer Scripts</a> with narration, visual direction, music notes and short versions for social media. You can also explore <a href="#services">all writing services</a>.';
+  }
+  if (t.indexOf("case study") >= 0 || t.indexOf("costco") >= 0) {
+    return 'Every sample in <a href="#work">Selected Work</a> has its own case study inside it. Start with the <a href="#project-how-costco-makes-billions">Costco documentary case study</a> to see how I research a business model and turn it into a clear story.';
+  }
+  if (t.indexOf("technical writer") >= 0 || t.indexOf("documentation") >= 0 || t.indexOf("docs") >= 0) {
+    return 'I can help with that. My <a href="#service-technical-writing">Technical Writing service</a> covers articles, documentation, tutorials and user guides. You can also <a href="#contact">send a project inquiry</a> and I will reply with next steps.';
+  }
+  if (t.indexOf("script") >= 0 || t.indexOf("youtube") >= 0 || t.indexOf("video") >= 0) {
+    return 'Great, scripts are a core part of my work. See my <a href="#service-youtube-scriptwriting">YouTube Scriptwriting service</a> for educational, explainer and documentary scripts, or browse <a href="#work">selected work</a> for samples.';
+  }
+  if (t.indexOf("portfolio") >= 0 || t.indexOf("work") >= 0 || t.indexOf("sample") >= 0 || t.indexOf("project") >= 0) {
+    return 'You can explore my writing samples in <a href="#work">Selected Work</a>. It includes twenty three projects across AI, SaaS, business, history, travel, entertainment, articles and short form writing, plus the complete sample file library.';
+  }
+  if (t.indexOf("hire") >= 0 || t.indexOf("contact") >= 0 || t.indexOf("email") >= 0 || t.indexOf("whatsapp") >= 0 || t.indexOf("phone") >= 0 || t.indexOf("price") >= 0 || t.indexOf("cost") >= 0 || t.indexOf("budget") >= 0) {
+    return 'The fastest way to hire me is the <a href="#contact">contact form</a>. Share your topic, audience and timeline, and I will reply with next steps. You can also email me directly at <a href="mailto:' + PROFILE.email + '">' + PROFILE.email + '</a>, or message me on <a href="https://wa.me/' + PROFILE.whatsapp + '" target="_blank" rel="noopener">WhatsApp at +234 803 909 7053</a>.';
+  }
+  if (t.indexOf("service") >= 0 || t.indexOf("offer") >= 0 || t.indexOf("do you do") >= 0) {
+    return 'I offer fifteen writing services, including <a href="#service-technical-writing">Technical Writing</a>, <a href="#service-youtube-scriptwriting">YouTube Scriptwriting</a>, <a href="#service-book-trailer-scripts">Book Trailer Scripts</a>, <a href="#service-website-landing-page-copywriting">Website Copywriting</a>, articles, emails, ebooks and editing. See <a href="#services">all services</a>, each with its own page.';
+  }
+  if (t.indexOf("ai") >= 0) {
+    return 'AI content is one of my specializations. My <a href="#service-ai-content-writing">AI Content Writing service</a> covers generative AI, agentic systems, tool reviews and industry analysis, explained clearly and checked for accuracy.';
+  }
+  if (t.indexOf("saas") >= 0 || t.indexOf("software") >= 0) {
+    return 'For software brands I offer <a href="#service-saas-content-writing">SaaS Content Writing</a>, including blog articles, product explainers, tutorials and feature documentation.';
+  }
+  if (t.indexOf("process") >= 0 || t.indexOf("how do you work") >= 0 || t.indexOf("timeline") >= 0 || t.indexOf("long") >= 0) {
+    return 'My process has five steps: Research, Planning, Writing, Editing and Delivery. You can read about each step in the <a href="#process">Process section</a>. Timelines depend on scope, so share your deadline in the <a href="#contact">contact form</a> and I will confirm what is possible.';
+  }
+  if (t.indexOf("about") >= 0 || t.indexOf("who") >= 0) {
+    return 'I am Goodness Augustine, a Technical Writer and YouTube Scriptwriter specializing in AI, SaaS and Technology. You can read more in the <a href="#about">About section</a>.';
+  }
+  if (t.indexOf("hello") >= 0 || t.indexOf("hi") >= 0 || t.indexOf("hey") >= 0) {
+    return "Hello, and welcome. Ask me about my services, my portfolio or how to hire me, or choose one of the options below.";
+  }
+  if (t.indexOf("thank") >= 0) {
+    return 'You are welcome. If you are ready to start, the <a href="#contact">contact form</a> is the best next step.';
+  }
+  return 'I can help with questions about my services, portfolio, process and hiring. Try one of the options below, or send your question through the <a href="#contact">contact form</a> and I will reply personally.';
+}
+function addMsg(html, who){
+  var body = document.getElementById("chatBody");
+  var div = document.createElement("div");
+  div.className = "msg " + who;
+  div.innerHTML = html;
+  body.appendChild(div);
+  requestAnimationFrame(function(){ body.scrollTop = body.scrollHeight; });
+  setTimeout(function(){ body.scrollTop = body.scrollHeight; }, 60);
+  div.querySelectorAll("a").forEach(function(a){
+    a.addEventListener("click", function(){
+      if (a.getAttribute("href").indexOf("#") === 0) closeChat();
+    });
+  });
+}
+var chatStarted = false;
+function openChat(){
+  var panel = document.getElementById("chatPanel");
+  panel.classList.add("open");
+  panel.setAttribute("aria-hidden","false");
+  document.getElementById("chatFab").setAttribute("aria-expanded","true");
+  document.getElementById("chatFab").setAttribute("aria-label","Close chat assistant");
+  if (!chatStarted) {
+    chatStarted = true;
+    addMsg("Hello! Welcome to Goodness Augustine's portfolio. How can I help you today?", "bot");
+  }
+  setTimeout(function(){ document.getElementById("chatInput").focus(); }, 250);
+}
+function closeChat(){
+  var panel = document.getElementById("chatPanel");
+  if (!panel.classList.contains("open")) return;
+  panel.classList.remove("open");
+  panel.setAttribute("aria-hidden","true");
+  document.getElementById("chatFab").setAttribute("aria-expanded","false");
+  document.getElementById("chatFab").setAttribute("aria-label","Open chat assistant");
+}
+function bindChat(){
+  var chips = document.getElementById("chatChips");
+  chips.innerHTML = CHAT_OPTIONS.map(function(o){
+    return '<button class="chip-btn" type="button">' + esc(o) + '</button>';
+  }).join("");
+  chips.querySelectorAll(".chip-btn").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      addMsg(esc(btn.textContent), "user");
+      setTimeout(function(){ addMsg(chatReply(btn.textContent), "bot"); }, 350);
+    });
+  });
+  document.getElementById("chatFab").addEventListener("click", function(){
+    var panel = document.getElementById("chatPanel");
+    if (panel.classList.contains("open")) closeChat(); else openChat();
+  });
+  document.getElementById("chatClose").addEventListener("click", closeChat);
+  document.getElementById("chatForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    var input = document.getElementById("chatInput");
+    var text = input.value.trim();
+    if (!text) return;
+    addMsg(esc(text), "user");
+    input.value = "";
+    setTimeout(function(){ addMsg(chatReply(text), "bot"); }, 350);
+  });
+}
+
+/* ---------- Resume download ---------- */
+function bindResume(){
+  document.getElementById("resumeBtn").addEventListener("click", function(){
+    var lines = [
+      "GOODNESS AUGUSTINE",
+      "Technical Writer and YouTube Scriptwriter | AI, SaaS and Technology",
+      "Email: " + PROFILE.email,
+      "",
+      "PROFILE",
+      "Freelance technical writer and YouTube scriptwriter helping technology brands,",
+      "SaaS companies, businesses, creators and authors transform complex ideas into",
+      "clear technical content, YouTube and book trailer scripts, website copy,",
+      "articles, ebooks and engaging educational storytelling.",
+      "",
+      "SERVICES"
+    ];
+    SERVICES.forEach(function(s){ lines.push("- " + s.name + ": " + s.card); });
+    lines.push("", "FEATURED WRITING SAMPLES");
+    PROJECTS.forEach(function(p){
+      lines.push("- " + p.title + " (" + p.format + ", " + p.category + ")");
+    });
+    lines.push("", "PROCESS",
+      "01 Research, 02 Planning, 03 Writing, 04 Editing, 05 Delivery",
+      "",
+      "WORKING STANDARDS",
+      "- Clear communication",
+      "- Research and accuracy",
+      "- Attention to detail",
+      "- Professional delivery",
+      "- Audience focused content");
+    var blob = new Blob([lines.join("\n")], { type: "text/plain" });
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "Goodness-Augustine-Resume.txt";
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(function(){ URL.revokeObjectURL(a.href); }, 2000);
+  });
+}
+
+/* ---------- Init ---------- */
+renderHome();
+bindMotion();
+bindNav();
+bindReveal();
+bindChat();
+bindResume();
+var track = document.getElementById("stripTrack");
+track.innerHTML += track.innerHTML;
+document.getElementById("year").textContent = new Date().getFullYear();
+route();
+</script>
+</body>
+</html>
